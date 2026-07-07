@@ -8,6 +8,7 @@ Autor: José Luis González Gualdrón.
 Ejecutar localmente:   streamlit run app.py
 """
 from pathlib import Path
+
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -28,7 +29,7 @@ PALETA = px.colors.sequential.Blues_r
 @st.cache_data
 def cargar_datos():
     ruta = Path(__file__).parent / "data" / "importaciones_8419_2026-01.csv"
-       df = pd.read_csv(ruta, parse_dates=["fecha"])
+    df = pd.read_csv(ruta, parse_dates=["fecha"])
     # limpieza cosmética del nombre de mercancía (queda tras el "~")
     df["mercancia"] = (
         df["mercancia"].str.split("~").str[-1].str.strip().str.title()
