@@ -1,0 +1,1112 @@
+fecha,arancel,mercancia,pais_origen,aduana,via_transporte,unidad,cantidad,cif_usd
+2026-01-16,84199090,SIN-CODIGO ~PLACAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,2620.0,118487.01
+2026-01-06,84198990,SIN-CODIGO ~PLANCHA DE TRANSFERENCIA,Malasia,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,4598.03
+2026-01-06,84198990,SIN-CODIGO ~PLANCHA DE TRANSFERENCIA,Malasia,San Antonio,"Marítima, Fluvial Y Lacustre",U,147.0,4983.33
+2026-01-06,84198990,SIN-CODIGO ~PLANCHA DE TRANSFERENCIA,Malasia,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,3510.1
+2026-01-30,84195000,SIN-CODIGO ~INTERCAMBIADO DE CALOR,Alemania,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,299477.83
+2026-01-30,84199090,SIN-CODIGO ~CORDON DE SELLADO,Alemania,Talcahuano,"Marítima, Fluvial Y Lacustre",KN,7.5231,172.11
+2026-01-07,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,China,Antofagasta,"Marítima, Fluvial Y Lacustre",U,1.0,2835.95
+2026-01-05,84198990,SIN-CODIGO ~REACTOR QUIMICO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,6200.56
+2026-01-05,84198990,SIN-CODIGO ~CONTROLADOR DE TEMPERATURA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2259.44
+2026-01-07,84192000,SIN-CODIGO ~EQUIPO ESTERILIZADOR AUTOCLAVE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,3591.9
+2026-01-07,84193900,SIN-CODIGO ~SECADORA POR FRIO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,1444.45
+2026-01-07,84193900,SIN-CODIGO ~SECADORA POR FRIO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,1219.27
+2026-01-07,84198990,SIN-CODIGO ~INCUBADORA CON AGITACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,950.15
+2026-01-07,84193900,SIN-CODIGO ~HORNO DE SECADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,873.26
+2026-01-07,84198990,SIN-CODIGO ~BANO TERMOSTATICO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,664.56
+2026-01-14,84198990,SIN-CODIGO ~PLACA CALENTADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,938.52
+2026-01-14,84199090,SIN-CODIGO ~PLACAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,238.3923,2558.94
+2026-01-14,84199090,SIN-CODIGO ~PLACAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,447.8385,4807.18
+2026-01-15,84193900,SIN-CODIGO ~SECADORA POR PULVERIZACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,10364.0
+2026-01-16,84193900,FN-10F ~SECADOR DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,1684.35
+2026-01-16,84193900,FN-20F ~SECADOR DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,816.66
+2026-01-19,84199090,303892 ~KIT DE REACONDICIONAMIENTO,Canadá,Metropolitana,Aéreo,KN,13.7923,3801.66
+2026-01-19,84192000,88.625.02 ~CONTENEDOR,Turquia,Metropolitana,Courier/Aéreo,U,2.0,473.75
+2026-01-20,84198920,0402275 ~EVAPORADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2919.58
+2026-01-27,84192000,003829 ~HORNITO DE FOTOCURADO,Brasil,Metropolitana,Aéreo,U,3.0,1257.5
+2026-01-09,84198990,SIN-CODIGO ~EQUIPO SECADOR,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,33386.73
+2026-01-06,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Alemania,Valparaíso,"Marítima, Fluvial Y Lacustre",U,5.0,441.67
+2026-01-26,84193900,SIN-CODIGO ~TERMOCURADORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,3228.94
+2026-01-29,84199090,LL923210 ~ INSERTO DE CABEZA DE SELLO~ SPXF,Japón,Metropolitana,Aéreo,KN,3.9692,642.85
+2026-01-15,84195000,Z919-144 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,5355.9
+2026-01-15,84195000,CT-9950-8001A ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,4.0,1285.02
+2026-01-26,84198990,0600220 ~BRUMIZADOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,144.0,3499.6
+2026-01-26,84198990,0600143 ~BRUMIZADOR ELECTRICO,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,360.0,5238.75
+2026-01-27,84198100,AT51588 ~PEROL,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,24.0,821.32
+2026-01-12,84198990,PC-516 ~HUMIDIFICADOR DE AIRE,Francia,Metropolitana,Courier/Aéreo,U,5.0,205.57
+2026-01-15,84195000,8M0132390 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,929.19
+2026-01-22,84193400,SIN-CODIGO ~DESHIDRATADORA AGRICOLA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,5127.49
+2026-01-22,84199090,SIN-CODIGO ~BANDEJAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,139.2385,1151.55
+2026-01-06,84198990,COOLER ~ENFRIADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,362.93
+2026-01-08,84199090,09849661001 ~ARCHIVADOR DE PORTAOBJETOS,Japón,Metropolitana,Aéreo,KN,1.1692,2293.61
+2026-01-09,84199090,07743556001 ~KIT DE BLOQUEADORES,Alemania,Metropolitana,Aéreo,KN,2.3846,3364.27
+2026-01-09,84199090,09849661001 ~ARCHIVADOR DE PORTAOBJETOS,Alemania,Metropolitana,Aéreo,KN,3.2538,4587.02
+2026-01-15,84195000,86614404 ~INTERCAMBIADOR DE CALOR,Holanda,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,9244.7
+2026-01-15,84195000,88536380 ~RECUPERADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,13269.51
+2026-01-20,84198990,23522416 ~NUCLEO ENFRIADOR DE ACEITE,Estados Unidos de América,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,276.65
+2026-01-20,84199090,838020405 ~EJE RANURADO,Alemania,Metropolitana,Aéreo,KN,0.3769,133.0
+2026-01-05,84191200,SIN-CODIGO ~CALENTADORES DE AGUA,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,96.0,43966.65
+2026-01-12,84198990,5717019040 ~SOPLADOR DE AIRE CALIENTE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,500.0,5835.0
+2026-01-22,84199090,452364 ~PLACAS,Estados Unidos de América,Antofagasta,"Marítima, Fluvial Y Lacustre",KN,46.8231,2028.58
+2026-01-22,84199090,452764 ~PLACAS,Estados Unidos de América,Antofagasta,"Marítima, Fluvial Y Lacustre",KN,69.5923,3015.21
+2026-01-13,84191200,SIN-CODIGO ~CALENTADOR DE AGUA,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,96.0,45268.36
+2026-01-16,84198100,SIN-CODIGO ~MAQUINA PREPARADORA DE BEBIDAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1526.9
+2026-01-09,84195000,0504095196 ~INTERCAMBIADOR DE CALOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,452.65
+2026-01-08,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Courier/Aéreo,U,2.0,8194.63
+2026-01-15,84191200,SWP-150I ~CALENTADOR SOLAR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,15.0,3963.06
+2026-01-15,84191200,SW-300I ~CALENTADOR SOLAR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,15.0,3118.17
+2026-01-15,84191200,SW-250I ~CALENTADOR SOLAR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,15.0,2708.38
+2026-01-15,84191200,SW-300 ~CALENTADOR SOLAR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,40.0,8027.32
+2026-01-15,84199090,SW-TK7Y ~CONTROLADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,342.0,5115.44
+2026-01-15,84193900,SIN-CODIGO ~SECADOR DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,5717.88
+2026-01-22,84193900,2679 ~EQUIPO SECADOR,Argentina,Los Andes,Carretero / Terrestre,U,1.0,660606.01
+2026-01-05,84195000,SIN-CODIGO ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1170.0
+2026-01-19,84198920,TXN0502C27C1 ~EVAPORADORES,Argentina,Los Andes,Carretero / Terrestre,U,2.0,7464.4
+2026-01-26,84198990,SIN-CODIGO ~CONDENSADORES EVAPORATIVOS,Brasil,Los Andes,Carretero / Terrestre,U,1.0,45775.8
+2026-01-06,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,25.0,903.85
+2026-01-06,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,322.58
+2026-01-14,84195000,SIN-CODIGO ~ENFRIADOR,Alemania,Metropolitana,Aéreo,U,241.0,88963.81
+2026-01-27,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,19.0,696.11
+2026-01-27,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,501.84
+2026-01-25,84198100,SIN-CODIGO ~PLACA,Brasil,Metropolitana,Aéreo,U,6.0,5025.57
+2026-01-25,84199090,SIN-CODIGO ~TERMOSTATO,Brasil,Metropolitana,Aéreo,KN,14.4923,1159.64
+2026-01-27,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,3535.74
+2026-01-14,84198990,FERMENT.TANK ~ ESTANQUE DE FERMENTACION~ S.M.E.,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,4.0,53578.82
+2026-01-02,84195000,PE-25460304 ~ INTERCAMBIADOR DE CALOR~ S.F.T.-,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,365.08
+2026-01-02,84198920,11E800U0000 ~ EVAPORADOR ROTATORIO~ BUCHI~ E-8,Suiza,Metropolitana,Aéreo,U,1.0,25913.98
+2026-01-06,84195000,1094-1398-73 ~ INTERCAMBIADOR DE CALOR~ A.C.A.-,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,3356.53
+2026-01-09,84195000,6060002748 ~ ENFRIADOR DE ACEITE~ EPIROC~ 606,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,6835.72
+2026-01-09,84195000,9106161862 ~ ENFRIADOR DE ACEITE~ EPIROC~ 910,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,6124.58
+2026-01-15,84198990,IN260 ~ INCUBADOR~ M.GMBH-F~ IN260~ PARA,Alemania,Valparaíso,"Marítima, Fluvial Y Lacustre",U,3.0,10019.95
+2026-01-16,84195000,1094236401 ~ RADIADOR~ P.T.D.-F~ DE METAL COM,Bélgica,Metropolitana,Aéreo,U,1.0,331.93
+2026-01-22,84193900,8102-3650-15 ~ SECADOR~ A.C.A.-F~ CD+ 85-40C 23,Bélgica,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,10522.93
+2026-01-19,84199090,2659609906 ~ KIT DE REPARACION~ E.D.S.-F~ DE,Estados Unidos de América,Metropolitana,Aéreo,KN,0.01,23949.84
+2026-01-23,84195000,1621411100 ~ ENFRIADOR DE ACEITE~ ATLAS~ 1621,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,8802.74
+2026-01-29,84193900,3222986198 ~ SECADOR~ E.R.D.-F~ DE METAL COMU,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,3.0,615.21
+2026-01-26,84199090,3222290121 ~ KIT DE REPARACION~ E.R.D.-F~ DE,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,0.128,226.87
+2026-01-26,84195000,3217000247 ~ ENFRIADOR DE ACEITE~ E.R.D.-F~ D,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,3983.24
+2026-01-28,84198990,KL37235 ~ UNIDAD DE FERMENTACION~ AMCO-F~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,4815.34
+2026-01-28,84198990,KL37228 ~ UNIDAD DE FERMENTACION~ AMCO-F~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,3785.12
+2026-01-28,84198990,KL25904 ~ UNIDAD DE FERMENTACION~AMCO-F~ G,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,44.0,2126.59
+2026-01-28,84198990,KL25898 ~ UNIDAD DE FERMENTACION~ AMCO-F~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,915.75
+2026-01-30,84195000,9106077581 ~ ENFRIADOR DE ACEITE~ EPIROC~ 910,Suecia,Metropolitana,Aéreo,U,2.0,3458.26
+2026-01-07,84195000,U.105533 ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1157.53
+2026-01-01,84198990,09702937 ~DISPOSITIVO TERMICO,China,Metropolitana,Aéreo,U,1.0,1705.97
+2026-01-07,84195000,CJP3NQ-9F464-AA ~ENFRIADOR DE GASES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,1022.83
+2026-01-12,84195000,11083216 ~INTERCAMBIADOR DE CALOR,México,Metropolitana,Courier/Aéreo,U,3.0,509.88
+2026-01-13,84195000,07398790 ~INTERCAMBIADOR DE CALOR,Alemania,Metropolitana,Aéreo,U,1.0,5688.89
+2026-01-19,84195000,53568990 ~ REENFRIADOR~ KALMAR-F~ MONTADO~,Estados Unidos de América,Metropolitana,Aéreo,U,84.0,10093.71
+2026-01-20,84198990,MINI-PRO ~LECTOR AUTOMATICO,Argentina,Metropolitana,Aéreo,U,10.0,6839.32
+2026-01-20,84198990,MINI-BIO ~LECTOR AUTOMATICO,Argentina,Metropolitana,Aéreo,U,14.0,10411.56
+2026-01-27,84195000,15135094 ~INTERCAMBIADOR DE CALOR,España,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,2231.51
+2026-01-27,84195000,11083216 ~INTERCAMBIADOR DE CALOR,China,Metropolitana,Courier/Aéreo,U,14.0,2171.88
+2026-01-27,84195000,11083216 ~INTERCAMBIADOR DE CALOR,Japón,Metropolitana,Courier/Aéreo,U,1.0,169.96
+2026-01-06,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,China,Metropolitana,Aéreo,U,2.0,2578.76
+2026-01-12,84198990,SIN-CODIGO ~ARMARIO DE METAL,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,7.0,6504.94
+2026-01-10,84195000,SIN-CODIGO ~ENFRIADOR DE ACEITE,China,Iquique,Carretero / Terrestre,U,11.0,560.92
+2026-01-13,84195000,7359077 ~INTERCAMBIADOR DE CALOR,China,Metropolitana,Courier/Aéreo,U,1.0,1311.9
+2026-01-13,84195000,7359077 ~INTERCAMBIADOR DE CALOR,China,Metropolitana,Courier/Aéreo,U,1.0,1627.89
+2026-01-23,84193390,SIN-CODIGO ~MAQUINA,Chile,Arica,Carretero / Terrestre,U,1.0,143.72
+2026-01-27,84195000,SIN-CODIGO ~CONJUNTO INTERCOOLER,China,Iquique,Carretero / Terrestre,U,44.0,1428.74
+2026-01-09,84193900,FOODDESHYDRATOR ~DESHIDRATADOR DE ALIMENTOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,641.8
+2026-01-14,84198990,BJPX-ST80B ~INCUBADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,13702.77
+2026-01-14,84198990,BJPX-ST68B ~INCUBADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,13281.16
+2026-01-12,84199090,29871HER ~ELEMENTO,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,8.8154,4527.67
+2026-01-12,84199090,25851HER ~ELEMENTO,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,0.2538,130.26
+2026-01-12,84199090,19161HER ~CIRCUITO DE CORTE,China,Metropolitana,Courier/Aéreo,KN,1.1615,600.24
+2026-01-21,84198990,DLT-100 ~ TORRE DE ENFRIAMIENTO~ SHANDONG,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,5170.0
+2026-01-09,84198990,BJPX-I-150 ~INCUBADOR BIOQUIMICO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,2023.83
+2026-01-12,84198990,9103-B-256 ~CALIBRADOR DE TEMPERATURA,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,4221.27
+2026-01-12,84198990,9140-A-256 ~CALIBRADOR DE TEMPERATURA,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,3605.75
+2026-01-15,84198990,TC-96/G/H(B)C ~ TERMOCICLADOR~ HBTCL-F~ TC-96/G/,China,Metropolitana,Aéreo,U,1.0,1965.13
+2026-01-20,84198100,RX3 ~MAQUINA TOSTADORA DE CAFE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,6753.6
+2026-01-18,84198990,Y-HOT.MET ~PISTOLA DE SILICONA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1320.0,1143.62
+2026-01-24,84198990,Y-GLU ~PISTOLA DE SILICONA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6000.0,1042.97
+2026-01-27,84191100,124241202047 ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,500.0,10170.06
+2026-01-02,84195000,SIN-CODIGO ~ INTERCAMBIADOR DE CALOR~ ALFA-F~,Suecia,Metropolitana,Aéreo,U,8.0,3016.44
+2026-01-02,84195000,SIN-CODIGO ~ INTERCAMBIADOR DE CALOR~ ALFA-F~,Suecia,Metropolitana,Aéreo,U,3.0,4502.65
+2026-01-05,84199090,SIN-CODIGO ~PLACA,España,Metropolitana,Aéreo,KN,92.6923,5329.53
+2026-01-09,84199090,SIN-CODIGO ~PLACAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,100.0,3937.83
+2026-01-22,84195000,SIN-CODIGO ~ INTERCAMBIADOR DE CALOR~ A.L.S.-,Suecia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,22123.09
+2026-01-05,84195000,2B350.D ~INTERCAMBIADOR DE CALOR,Suecia,Metropolitana,Aéreo,U,2.0,14946.64
+2026-01-08,84198990,NGL-LJE-1 ~HIDROCOLADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,20.0,3434.84
+2026-01-08,84198990,NGL-LJM-2 ~HIDROCOLADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1259.0,5717.63
+2026-01-08,84199090,3641190403 ~PLACA,Suecia,Metropolitana,Courier/Aéreo,KN,40.0,7540.95
+2026-01-23,84199090,C/3704 ~PLATOS,Suecia,Metropolitana,Aéreo,KN,250.58,5755.18
+2026-01-28,84195000,76625411220EE ~INTERCAMBIADOR DE CALOR,Italia,Metropolitana,Aéreo,U,1.0,1979.31
+2026-01-07,84198990,SIN-CODIGO ~MAQUINA TOSTADORA~ECOAGRO-F~ELECT,Perú,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,4855.81
+2026-01-07,84199090,SIN-CODIGO ~CONJUNTO DE REPUESTOS~ECOAGRO-F~0,Perú,San Antonio,"Marítima, Fluvial Y Lacustre",KN,3.0,202.33
+2026-01-06,84193390,BK-FD10P ~ LIOFILIZADOR~ BIOBASE BIOLIN-F~,China,Metropolitana,Aéreo,U,1.0,2925.0
+2026-01-09,84193900,13601314 ~MAQUINA DE SECADO DE RESINA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,87822.31
+2026-01-27,84198990,HTYPAJ180900 ~CALENTADOR DE BOQUILLA,Corea del Sur,Metropolitana,Courier/Aéreo,U,8.0,1951.37
+2026-01-27,84198990,HTCT0944380 ~CALENTADOR DE CARTUCHO,Corea del Sur,Metropolitana,Courier/Aéreo,U,2.0,1626.14
+2026-01-30,84195000,LS-LP023 ~EQUIPO CONDENSADOR DE ACEITE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,52409.51
+2026-01-30,84198990,SIN-CODIGO ~ENFRIADOR DE AGUA,China,Iquique,"Marítima, Fluvial Y Lacustre",U,2.0,25560.0
+2026-01-09,84199090,SINCODIGO ~TUBOS~YUHONG HOLDING-F~MOD.15.88,China,Metropolitana,Aéreo,KN,460.0,4752.0
+2026-01-20,84199090,SIN-CODIGO ~ENFRIADOR DE ACEITE ~MOTOR STATE-,Otros,Metropolitana,Courier/Aéreo,KN,2.9435,1310.15
+2026-01-28,84199090,STD1200462 ~ASPAS C/RODETE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,138.0,4511.63
+2026-01-13,84198990,SMARTY-16TT ~MAQUINA PREPARADORA DE HELADO,Eslovenia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,36562.92
+2026-01-13,84198990,SWEETY-130 ~MAQUINA PREPARADORA DE HELADO,Eslovenia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,18165.39
+2026-01-27,84198990,4431-5902 ~BANO SECO CALENTADOR MUESTRAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,1451.61
+2026-01-27,84199090,4431-9923 ~BLOQUE ACCESORIO,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,7.7,5.83
+2026-01-27,84195000,1000-11X380X1MM ~INTERCAMBIADOR DE CALOR,Brasil,Los Andes,Carretero / Terrestre,U,7.0,5870.12
+2026-01-02,84195000,RE500657 ~ ENFRIADOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,650.29
+2026-01-07,84195000,RE522589 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,3.0,2238.39
+2026-01-15,84195000,RE522589 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,774.49
+2026-01-15,84195000,RE522589 ~ INTERCAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,793.69
+2026-01-16,84195000,RE522589 ~ INTERCAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,780.13
+2026-01-19,84195000,DZ128969 ~ RADIADOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Courier/Aéreo,U,1.0,2171.77
+2026-01-26,84195000,RE522589 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,784.8
+2026-01-28,84198100,SIN-CODIGO ~HORNO DE BRASAS,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2090.63
+2026-01-28,84198100,SIN-CODIGO ~HORNO ELECTRICO,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,6148.9
+2026-01-28,84199090,SIN-CODIGO ~CAMPANA DE HORNO,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,32.1462,1136.32
+2026-01-28,84198100,SIN-CODIGO ~HORNO ELECTRICO,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,7169.11
+2026-01-28,84198100,SIN-CODIGO ~HORNO ELECTRICO,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,6508.0
+2026-01-28,84198100,SIN-CODIGO ~HORNO ELECTRICO,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,6751.49
+2026-01-28,84199090,SIN-CODIGO ~ARMARIO HORNO,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,2.0,1283.89
+2026-01-28,84199090,SIN-CODIGO ~CORTACHISPAS HORNO,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,8.1385,287.77
+2026-01-28,84199090,SIN-CODIGO ~PINON TENSOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,10.5154,371.64
+2026-01-28,84199090,SIN-CODIGO ~MOTOR DE HORNO,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,12.6615,447.52
+2026-01-28,84199090,SIN-CODIGO ~PIEZA COLISO FRONTAL,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,0.6923,24.57
+2026-01-27,84195000,364196000 ~ENFRIADOR,Estados Unidos de América,Antofagasta,"Marítima, Fluvial Y Lacustre",U,6.0,7758.11
+2026-01-27,84199090,437619600 ~JUEGO PIEZAS DE REPARACION,Estados Unidos de América,Antofagasta,"Marítima, Fluvial Y Lacustre",KN,0.02,208.11
+2026-01-20,84195000,364196000 ~ENFRIADOR,India,Antofagasta,"Marítima, Fluvial Y Lacustre",U,99.0,93525.73
+2026-01-20,84195000,437610000 ~ENFRIADOR DE ACEITE,India,Antofagasta,"Marítima, Fluvial Y Lacustre",U,15.0,12258.67
+2026-01-20,84195000,437611200 ~KIT ENFRIADOR,India,Antofagasta,"Marítima, Fluvial Y Lacustre",U,2.0,19350.85
+2026-01-26,84193400,LINEA-SECADORA ~MAQUINA DE SECADO DE NUECES,Estados Unidos de América,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,230422.0
+2026-01-15,84198920,1220D53 ~ EVAPORADOR~ T-F~ EPPENDORF 220V-,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,3174.79
+2026-01-15,84198920,1220D53 ~ EVAPORADOR~ T-F~ EPPENDORF 220V-,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,1282.61
+2026-01-23,84198990,000010 ~ INCUBADORA~ P-F~ I-30BLL~ LOS DE,Corea del Sur,Valparaíso,"Marítima, Fluvial Y Lacustre",U,5.0,10538.33
+2026-01-23,84198990,9106A12E ~ CIRCULADOR~ POLYSCIENCE-F~ CALEF,Corea del Sur,Valparaíso,"Marítima, Fluvial Y Lacustre",U,3.0,1580.75
+2026-01-23,84198990,6032100210 ~ BANO DE CIRCULACION~ DL-F~ REFRI,Corea del Sur,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,1565.7
+2026-01-12,84198990,47711 ~ DISPENSADOR DE PARAFINA~ KK-F~ D,Estados Unidos de América,Metropolitana,Aéreo,U,12.0,2919.84
+2026-01-24,84194000,101581 ~ UNIDAD DE DESTILACION~ CGR-F~ VA,Alemania,Metropolitana,Aéreo,U,1.0,3238.66
+2026-01-07,84199090,240086296 ~CAMARA DE COMBUSTION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,4.02,5.49
+2026-01-07,84199090,240084775 ~CAMARA DE COMBUSTION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,3.2,50.06
+2026-01-07,84199090,240086304 ~CONECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,0.22,22.38
+2026-01-07,84199090,240078480 ~CAMARA DE COMBUSTION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,3.6,54.33
+2026-01-07,84199090,240078484 ~QUEMADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,0.8,2.14
+2026-01-07,84199090,240078480 ~CAMARA DE COMBUSTION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,1.1,18.11
+2026-01-07,84199090,7513046 ~PERILLA,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,0.05,1.83
+2026-01-07,84199090,240086295 ~CAMARA DE COMBUSTION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,4.0,15.87
+2026-01-07,84199090,240082239 ~TUBOS DE EVACACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,10.8,87.9
+2026-01-07,84199090,240084771 ~CAJA DE PILAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,3.75,38.15
+2026-01-07,84199090,240084750 ~CAJA DE PILAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,1.95,15.26
+2026-01-07,84191100,240081719 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1152.0,55350.12
+2026-01-08,84191100,240081722 ~CALEFON,Hong Kong (Región administrativa especial de China),San Antonio,"Marítima, Fluvial Y Lacustre",U,828.0,56942.87
+2026-01-13,84191100,240081722 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,828.0,56574.11
+2026-01-07,84191100,240081720 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1136.0,62329.79
+2026-01-14,84198990,90600-3408 ~CALEFACTOR DE MANGUERA,Suecia,Metropolitana,Aéreo,U,6.0,960.23
+2026-01-20,84191100,240081730 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,286.0,29298.14
+2026-01-20,84191100,240081728 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,286.0,31160.43
+2026-01-20,84191100,240081723 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,236.0,16088.35
+2026-01-20,84191100,240081720 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,900.0,49502.7
+2026-01-20,84191100,240081727 ~CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,840.0,70745.71
+2026-01-15,84199090,6-3900561306 ~JUNTA DE PLACA,Suecia,Metropolitana,Aéreo,KN,4.2615,973.4
+2026-01-17,84199090,90519-4839 ~MALLA DE REJILLA,Suecia,Metropolitana,Aéreo,KN,3.1923,996.81
+2026-01-22,84195000,2685283-0000 ~INTERCAMBIADOR DE CALOR,Suecia,Metropolitana,Aéreo,U,1.0,4366.68
+2026-01-29,84195000,6-3287099285 ~ INTERCAMBIADOR DE CALOR~ TETRA P,Suecia,Metropolitana,Aéreo,U,1.0,1007.42
+2026-01-09,84192000,SIN-CODIGO ~AUTOCLAVES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1955.07
+2026-01-09,84192000,SIN-CODIGO ~AUTOCLAVES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,7581.09
+2026-01-12,84198100,SIN-CODIGO ~ COCINA ELECTRICA~ KUSINA-F~ G7K2,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,18.0,21262.13
+2026-01-12,84198100,SIN-CODIGO ~ COCINA ELECTRICA~ KUSINA-F~ G7K2,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,16818.3
+2026-01-12,84198100,SIN-CODIGO ~ SARTEN BASCULANTE~ KUSINA-F~ G9T,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,15861.77
+2026-01-12,84198100,SIN-CODIGO ~ SARTEN BASCULANTE~ KUSINA-F~ G9T,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,12856.66
+2026-01-12,84198100,SIN-CODIGO ~ ANAFE~ KUSINA-F~ G7K200E~ 4 PLAT,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,19.0,13236.97
+2026-01-12,84198100,SIN-CODIGO ~ COCEDOR DE PASTA~ KUSINA-F~ G9M1,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,8115.47
+2026-01-12,84198100,SIN-CODIGO ~ ANAFE~ KUSINA-F~ GRCYO4E~ 1 PLAT,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,4192.62
+2026-01-12,84198100,SIN-CODIGO ~ ANAFE~ KUSINA-F~ G7K200E-S~ 4 PL,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,3851.19
+2026-01-12,84198100,SIN-CODIGO ~ PLANCHA~ KUSINA-F~ G9I200E-C~ PA,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,2691.32
+2026-01-12,84198100,SIN-CODIGO ~ ANAFE~ KUSINA-F~ G7K200E-S~ 2 PL,Turquia,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,1849.02
+2026-01-07,84198100,SIN-CODIGO ~HORNO COMBINADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1746.33
+2026-01-07,84198100,SIN-CODIGO ~HORNO COMBINADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,4932.05
+2026-01-07,84198100,SIN-CODIGO ~HORNO COMBINADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,6138.6
+2026-01-07,84198100,SIN-CODIGO ~FREIDORA A GAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,4163.53
+2026-01-08,84192000,SIN-CODIGO ~ ESTERILIZADOR~ NINGBO AGGPO-F~ 1,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,198.7
+2026-01-15,84198100,SIN-CODIGO ~ PARRILLA GRILLADORA~WANHUI-F~ ML,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,1203.18
+2026-01-15,84198100,SIN-CODIGO ~ ESTACION CALENTADORA~WANHUI-F~ W,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,500.7
+2026-01-15,84198100,"SIN-CODIGO ~GOFRERA~WANHUI-F~ WMLP01, ELECTRI",China,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,269.34
+2026-01-15,84198100,"SIN-CODIGO ~ FREIDORA~WANHUI-F~ WEF602, ELECT",China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,221.87
+2026-01-15,84198100,"SIN-CODIGO ~ FREIDORA~WANHUI-F~ WEF801, ELECT",China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,121.42
+2026-01-15,84198100,"SIN-CODIGO ~ FREIDORA~WANHUI-F~ WEF401, ELECT",China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,64.02
+2026-01-12,84198100,SIN-CODIGO ~ CARRO BANDEJERO ELECTRICO~ RATIO,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,30806.6
+2026-01-12,84198100,SIN-CODIGO ~ CARRO BANDEJERO ELECTRICO~ RATIO,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,21887.78
+2026-01-09,84198100,SIN-CODIGO ~ HORNO DE COCCION~ LINCAT-F~ TCIB,Reino Unido,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,24922.03
+2026-01-26,84198990,SIN-CODIGO ~ MAQUINA DE COMPOSTAJE~ OKLIN~ GG,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,10600.3
+2026-01-26,84198990,SIN-CODIGO ~ MAQUINA DE COMPOSTAJE~ OKLIN~ GG,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,44630.13
+2026-01-26,84198990,SIN-CODIGO ~ MAQUINA DE COMPOSTAJE~ OKLIN~ GG,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,6427.57
+2026-01-26,84193900,SIN-CODIGO ~ SECADOR DE AIRE~ METALPLAN-F~ TI,Brasil,Los Andes,Carretero / Terrestre,U,8.0,4337.19
+2026-01-26,84193900,SIN-CODIGO ~ SECADOR DE AIRE~ METALPLAN-F~ TI,Brasil,Los Andes,Carretero / Terrestre,U,4.0,3179.2
+2026-01-26,84193900,SIN-CODIGO ~ SECADOR DE AIRE~ METALPLAN-F~ TI,Brasil,Los Andes,Carretero / Terrestre,U,2.0,1941.21
+2026-01-26,84193900,SIN-CODIGO ~ SECADOR DE AIRE~ METALPLAN-F~ TI,Brasil,Los Andes,Carretero / Terrestre,U,1.0,1102.19
+2026-01-30,84199090,SIN-CODIGO ~ CONTROLADOR~ SHANGHAI-F~ COMPLET,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,480.0,4883.18
+2026-01-06,84199090,ST-200-WHR-J ~TUBOS DE RECEPCION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,837.41,4980.58
+2026-01-06,84199090,ZY-D200 ~SISTEMA DE MARCADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,167.48,996.12
+2026-01-06,84199090,SMB-C ~BANO EN SECO,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,111.65,664.08
+2026-01-06,84199090,CCP-96H ~PLACA DE PRUEBAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,111.65,664.08
+2026-01-06,84199090,PCR-02-FC ~TUBOS DE RECEPCION,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,2846.38,16929.11
+2026-01-23,84195000,SIN-CODIGO ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,28224.78
+2026-01-23,84195000,SIN-CODIGO ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,19781.46
+2026-01-23,84195000,SIN-CODIGO ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,12544.34
+2026-01-13,84199090,SIN-CODIGO ~TUBOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,282.6462,1222.98
+2026-01-13,84199090,SIN-CODIGO ~TUBOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,820.2,3548.94
+2026-01-09,84195000,B120TH-120 ~ INTERCAMBIADOR DE CALOR~ H.E.T.C,China,Metropolitana,Courier/Aéreo,U,1.0,3744.95
+2026-01-09,84195000,LH481201MM ~INTERCAMBIADORES DE CALOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,156121.13
+2026-01-20,84198100,19114101 ~MARMITA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,10531.79
+2026-01-27,84193900,AIR.DRYER ~SECADOR DE AIRE,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,885.82
+2026-01-08,84193390,113475 ~MODULO SECADOR,Dinamarca,Talcahuano,"Marítima, Fluvial Y Lacustre",U,3.0,7064.29
+2026-01-26,84195000,YRECENER ~RECUPERADOR DE ENERGIA,Brasil,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,7749.14
+2026-01-26,84195000,YRECENECR ~RECUPERADOR DE ENERGIA,Brasil,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,3815.86
+2026-01-08,84199090,818276A ~ SENSOR~ MAERSK CONT.-F~ COD.8182,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,7.71,1128.31
+2026-01-06,84195000,185X0737 ~INTERCAMBIADOR DE CALOR,Dinamarca,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,59496.03
+2026-01-13,84198990,836684121 ~ ENFRIADOR DE ACEITE~ SHARK-F~ PA,Brasil,Metropolitana,Aéreo,U,111.0,251.06
+2026-01-27,84199090,818276A ~SENSOR,República Checa,Metropolitana,Courier/Aéreo,KN,6.73,1381.26
+2026-01-28,84198990,02250149-237 ~ENFRIADOR DE ACEITE,Estados Unidos de América,Metropolitana,Courier/Aéreo,U,11.0,1370.5
+2026-01-02,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Argentina,Metropolitana,Aéreo,U,1.0,3492.0
+2026-01-02,84192000,1008633 ~ESTERILIZADOR,Suiza,Metropolitana,Aéreo,U,2.0,193378.73
+2026-01-25,84192000,MTRH1500EXA ~CALENTADOR DE AGUA,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,3675.03
+2026-01-13,84192000,SIN-CODIGO ~AUTOCLAVE,Estados Unidos de América,Metropolitana,Aéreo,U,3.0,707.06
+2026-01-16,84198920,TMF714C0-L33-H48~EVAPORADORES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,25718.83
+2026-01-16,84198920,TD413A4 ~EVAPORADORES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,3629.85
+2026-01-16,84198990,SIN-CODIGO ~HORNO INCUBADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,894.18
+2026-01-16,84199090,SIN-CODIGO ~PLATO DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,822.4,9962.57
+2026-01-02,84192000,RIDER-50B ~ ESTERELIZADOR MEDICO~ S.M.I.CO-F,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,51911.2
+2026-01-02,84192000,RIDER-60B ~ ESTERELIZADOR MEDICO~ S.M.I.CO-F,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,44701.3
+2026-01-02,84192000,XG2.C ~ ESTERELIZADOR MEDICO~ S.M.I.CO-F,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,19569.69
+2026-01-02,84192000,CS-90 ~ UNIDAD DESINFECTANTE~ S.M.I.CO-F,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,5664.91
+2026-01-09,84198100,HEB-4F ~MAQUINA DE CALEFACCION~GUANGZHOU,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,457.0,32317.94
+2026-01-15,84191900,SIN-CODIGO ~ESTANTERIA DE QUEMADO~YANGMING-F~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,80.0,890.94
+2026-01-31,84199090,TUBESHEET ~PLACA~TORICH-F DE METAL~ REDONDA~,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,149.0,3244.05
+2026-01-05,84193310,DGJ ~APARATO DE LIOFILIZACION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,3993.49
+2026-01-05,84193310,SL-D-27 ~APARATO DE LIOFILIZACION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,3.0,1320.9
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,150.0,6700.99
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,150.0,6877.41
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,50.0,2589.19
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,350.0,22671.3
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,250.0,23643.79
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1500.0,67009.88
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,50.0,3238.76
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,12955.03
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,62.0,5863.66
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,215.0,20333.66
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,19349.14
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1000.0,51783.77
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,5178.38
+2026-01-19,84191100,SIN-CODIGO ~CALEFONES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,18.0,1702.35
+2026-01-29,84195000,4965487 ~ INTERCAMBIADOR DE CALOR~ SONGLIN,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,223.0,1009.49
+2026-01-29,84195000,02234409 ~ INTERCAMBIADOR DE CALOR~ DEUTZ~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,24.0,824.39
+2026-01-22,84193400,SIN-CODIGO ~ SECADOR DE AVELLANAS~ GF-F~ MODE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,17211.66
+2026-01-22,84193400,SIN-CODIGO ~ SECADOR DE AVELLANAS~ GF-F~ MODE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,16351.07
+2026-01-16,84198990,SIN-CODIGO ~AUTOCLAVE~ B.M.C.-F~ ITEM 5~ PARA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2464.67
+2026-01-23,84193500,SIN-CODIGO ~ SECADOR DE MADERA~ M.D.T.-F~ TIP,Alemania,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,152783.0
+2026-01-20,84198100,51PL2SVX ~MAQUINA EXPRESSO,Italia,Metropolitana,Courier/Aéreo,U,1.0,2247.17
+2026-01-06,84193390,SIN-CODIGO ~MAQUINA DESHIDRATADORA,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,1299.76
+2026-01-06,84193900,39930 ~SOPLADOR DE AIRE CALIENTE,Austria,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,1313.96
+2026-01-31,84193400,SC-15 ~SECADORA DE CELDA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,305348.83
+2026-01-02,84199090,360037330 ~SOPORTE DE MODULO,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,96.7769,1327.44
+2026-01-02,84199090,360037057 ~SOPORTE DE BASE DE QUEMADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,62.3154,854.79
+2026-01-02,84199090,360037352 ~SOPORTE ENFRENTES,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,38.4923,527.96
+2026-01-02,84199090,360037354 ~SOPORTE DE ENTRADA DE AGUA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,45.56,352.98
+2026-01-02,84199090,573720018 ~CARCASA EXTRACTORA DE GASES,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,900.0,5137.38
+2026-01-02,84199090,573017595A ~CONJUNTO TUBO DE DISTRIBUCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,144.4154,1790.98
+2026-01-02,84199090,573017594A ~CONJUNTO TUBO DE DISTRIBUCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,202.1769,2507.37
+2026-01-08,84191100,600050508G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4600.0,349996.31
+2026-01-08,84191100,600050516G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1050.0,79890.46
+2026-01-08,84191100,600052209G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1200.0,101814.89
+2026-01-08,84191100,600052217G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1150.0,97572.6
+2026-01-08,84191100,600074310G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,380.0,35364.88
+2026-01-08,84191100,600074619G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,150.0,15759.61
+2026-01-22,84199090,573028710 ~KIT QUEMADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,3728.0,22336.46
+2026-01-22,84199090,370030016 ~QUEMADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,3075.0,15196.63
+2026-01-22,84199090,370040016 ~TUBO DE DISTRIBUCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,1310.0,9441.53
+2026-01-22,84199090,370030014 ~QUEMADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,1410.5,6881.71
+2026-01-22,84199090,370040014 ~TUBO DE DISTRIBUCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,423.5,2888.68
+2026-01-22,84199090,370040015 ~TUBO DE DISTRIBUCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,690.5,4836.4
+2026-01-02,84199090,360900088 ~PRENSA ESTOPA,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,64.8,2028.71
+2026-01-02,84199090,360900090 ~PRENSA ESTRIADA,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,96.2,4323.81
+2026-01-02,84199090,SIN-CODIGO ~INYECTORES,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,49.0154,1024.6
+2026-01-19,84191100,600074520H ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,9485.0,432951.95
+2026-01-19,84191100,600074504H ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6844.0,270780.7
+2026-01-29,84191100,600050508G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4805.0,369934.05
+2026-01-29,84191100,600050505G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,6759.55
+2026-01-29,84191100,600074605H ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,6775.0,334130.41
+2026-01-29,84191100,600050516G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1370.0,105475.47
+2026-01-29,84191100,600052209G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1520.0,130992.25
+2026-01-29,84191100,600052217G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2410.0,207691.66
+2026-01-29,84191100,600074310G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,495.0,46570.72
+2026-01-29,84191100,600074618G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,310.0,32995.57
+2026-01-29,84191100,600074619G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,690.0,73441.76
+2026-01-29,84191100,600074316G ~CALENTADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,120.0,12772.48
+2026-01-08,84195000,680071525 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,1622.56
+2026-01-08,84195000,360830015 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,534.74
+2026-01-08,84195000,680071640 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,310.25
+2026-01-08,84195000,680071610 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,194.44
+2026-01-29,84195000,680071513 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,60.0,1428.7
+2026-01-29,84195000,680071640 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,466.6
+2026-01-29,84199090,680010011 ~PRENSAESTOPA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,14.5,423.96
+2026-01-14,84198990,8419 ~EXTRACTOR ARRASTRE VAPOR,Argentina,Los Andes,Carretero / Terrestre,U,1.0,1968.8
+2026-01-20,84195000,SIN-CODIGO ~PLACA CALENTADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,2021.76
+2026-01-20,84195000,SIN-CODIGO ~PLACA CALENTADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,1677.08
+2026-01-23,84198920,SIN-CODIGO ~INCUBADOR,Alemania,Metropolitana,Aéreo,U,1.0,9006.47
+2026-01-13,84199090,SCH0008967-02 ~TARJETAS ELECTRONICAS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,63.24,24328.19
+2026-01-13,84199090,SCH0009990-04 ~TABLERO DE VISUALIZACION,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,26.74,10286.67
+2026-01-13,84199090,SCH0009983-01 ~TARJETAS ELECTRONICAS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,2.79,1073.17
+2026-01-13,84199090,SCH0010080 ~BOTONERA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,0.24,93.05
+2026-01-13,84199090,Z0320001628 ~PIN,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,0.09,33.34
+2026-01-20,84198100,D24266B242339 ~CAFETERAS DE MOSTRADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,352.0,858174.16
+2026-01-20,84198100,D25216B163339 ~CAFETERAS DE MOSTRADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,176.0,294724.28
+2026-01-20,84199090,Z025B182003 ~PORTA FILTRO,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,31.0,2188.44
+2026-01-09,84195000,D0030334 ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,323.89
+2026-01-09,84195000,D0030120 ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,18.0,2530.44
+2026-01-12,84191100,JSQ16GT-T36Y75-0~CALENTADORES DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,348.0,48669.9
+2026-01-12,84199090,399100200100185 ~TARJETA ELECTRONICA,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,38.58,477.01
+2026-01-06,84193900,HIAA0000 ~ ARMARIOS DE SECADO~ STEELCO~ ID,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,23116.39
+2026-01-06,84193400,9050EN150/000017~ SECADOR DE AVELLANAS-ALMENDRAS~,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,284758.49
+2026-01-06,84193400,9050EN110/000014~ SECADOR DE AVELLANAS-ALMENDRAS~,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,70842.36
+2026-01-06,84193400,9050EN125/000011~ SECADOR AVELLANAS-ALMENDRAS ~ ZA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,25046.59
+2026-01-23,84199090,P-0125+AHNPBLV ~PLACAS INTERMEDIAS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,318.6,8715.6
+2026-01-23,84199090,TE-B0020+V020150~BASTIDORES,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,371.1,3759.97
+2026-01-23,84199090,P-0040PAHNPBLV ~PLACAS INTERMEDIAS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,55.4,1790.46
+2026-01-23,84199090,TE-B0070+V020200~BASTIDORES,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,267.26,4802.25
+2026-01-23,84195000,SSA-LB078030G20G~INTERCAMBIADORES DE CALOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,151.87
+2026-01-16,84198100,12441649 ~CAFETERAS DE MOSTRADOR,Suiza,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,14021.97
+2026-01-30,84199090,TE-B0210+V020251~BASTIDORES,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,13.67,1176.22
+2026-01-30,84199090,TE-B0210+V020251~BASTIDORES,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,18.63,1602.22
+2026-01-13,84199090,Z002A122006R-01 ~REJILLAS BANDEJA GOTEO,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,49.67,3804.49
+2026-01-13,84199090,Z002A145008CM ~ESTRUCTURA PUERTA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,42.24,3235.34
+2026-01-13,84199090,Z001A122001NA ~TAPA SUPERIOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,52.56,4025.25
+2026-01-26,84193400,9050EN150/000017~SECADOR DE AVELLANAS-ALMENDRAS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,85261.88
+2026-01-26,84193400,9050EN110/000014~SECADOR DE AVELLANAS-ALMENDRAS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,23568.33
+2026-01-26,84199090,905068060 ~SOPORTE SIN FIN,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,117.0,723.01
+2026-01-26,84199090,300605160 ~TURBINA QUEMADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,6.0,608.94
+2026-01-20,84195000,5686680 ~INTERCAMBIADORES DE CALOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,563.21
+2026-01-12,84198990,CR18500-TAW ~ENFRIADOR DE ACEITE,Japón,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,681.54
+2026-01-19,84198920,TB-300 ~EVAPORADORES DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,3.0,44508.68
+2026-01-21,84198920,TXN-080 ~EVAPORADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,5.0,79648.94
+2026-01-21,84198920,TXN-050 ~EVAPORADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,1.0,10080.91
+2026-01-26,84193390,FD-1200R ~EQUIPO DE LIOFILIZACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,358929.35
+2026-01-29,84198920,TXN-091.1 ~EVAPORADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,4.0,163796.43
+2026-01-29,84198920,TXN-063.1 ~EVAPORADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,4.0,55880.68
+2026-01-29,84198920,TXN-071.1 ~EVAPORADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,6.0,119387.55
+2026-01-29,84198920,TXN-063.1 ~EVAPORADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,2.0,13709.11
+2026-01-14,84198919,SIN-CODIGO ~AUTOCLAVE,Hungria,Metropolitana,Aéreo,U,1.0,15613.47
+2026-01-14,84198919,SIN-CODIGO ~GABINETE,Hungria,Metropolitana,Aéreo,U,1.0,2256.85
+2026-01-14,84198919,SIN-CODIGO ~GABINETE,Hungria,Metropolitana,Aéreo,U,3.0,2327.82
+2026-01-05,84198100,VDCBM-5L ~MAQUINA DISPENSADORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,168.0,27043.34
+2026-01-05,84198100,VDCBM-10L ~MAQUINA DISPENSADORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,144.0,25408.86
+2026-01-20,84193900,VDP-6AI ~DESHIDRATADOR DE ALIMENTOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,6881.47
+2026-01-20,84193900,VDP-10AI ~DESHIDRATADOR DE ALIMENTOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,80.0,8039.31
+2026-01-20,84193900,VDP-16AI ~DESHIDRATADOR DE ALIMENTOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,52.0,8394.96
+2026-01-16,84198100,100800 ~MODULO BANO MARIA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,12.0,1608.23
+2026-01-16,84198100,100886 ~FREIDORA ELECTRICA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,58.0,1784.57
+2026-01-16,84198100,100887 ~FREIDORA ELECTRICA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,58.0,2896.88
+2026-01-16,84198100,100893 ~PLANCHA DE COCCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,26.0,1323.57
+2026-01-16,84198100,100894 ~PLANCHA DE COCCION,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,26.0,2197.63
+2026-01-16,84198100,100897 ~TOSTADORA DE CINTA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,13.0,2434.88
+2026-01-16,84198100,100905 ~MAQUINA HOT DOG,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,13.0,1347.51
+2026-01-16,84198100,100907 ~WAFLERA PARA BARQUILLOS,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,10.0,336.18
+2026-01-16,84198100,100908 ~WAFLERA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,27.0,907.68
+2026-01-16,84198100,100912 ~VITRINA EXHIBIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,25.0,1320.69
+2026-01-16,84198100,100913 ~VITRINA EXHIBIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,64.0,7247.87
+2026-01-16,84198100,100914 ~VITRINA EXHIBIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,30.0,2362.84
+2026-01-05,84198100,391331 ~FREIDORA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2953.9
+2026-01-21,84198100,100874 ~HORNO DE CONVECCION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,92.0,16998.44
+2026-01-21,84198100,100873 ~HORNO DE CONVECCION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,70.0,11999.51
+2026-01-21,84198100,11879 ~HORNO DE CONVENCCION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,42.0,12157.58
+2026-01-08,84198100,100874 ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,162.0,30209.24
+2026-01-08,84198100,100879 ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,42.0,12270.17
+2026-01-08,84198100,100874 ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,59.0,11002.13
+2026-01-08,84198100,100873 ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,157.0,27162.41
+2026-01-08,84198100,100874 ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,72.0,13426.33
+2026-01-08,84198100,100873 ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,144.0,24913.29
+2026-01-15,84198990,100910 ~CAMARA FERMENTADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,34.0,14480.52
+2026-01-15,84198990,100910 ~CAMARA FERMENTADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,425.9
+2026-01-02,84195000,MLC139.0061 ~INTERCAMBIADOR DE CALOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,25797.76
+2026-01-09,84195000,96378 ~INTERCAMBIADOR DE CALOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,12.0,973.67
+2026-01-23,84198100,P32209 ~HORNO,Brasil,Los Andes,Carretero / Terrestre,U,8.0,4497.09
+2026-01-23,84198100,P32210 ~HORNO,Brasil,Los Andes,Carretero / Terrestre,U,10.0,6804.23
+2026-01-23,84198100,P32209 ~HORNO,Brasil,Los Andes,Carretero / Terrestre,U,7.0,3942.72
+2026-01-23,84198100,P32210 ~HORNO,Brasil,Los Andes,Carretero / Terrestre,U,9.0,6135.89
+2026-01-30,84198100,P32209 ~HORNO,Brasil,Los Andes,Carretero / Terrestre,U,8.0,4497.82
+2026-01-30,84198100,P32210 ~HORNO,Brasil,Los Andes,Carretero / Terrestre,U,10.0,6805.35
+2026-01-02,84199090,537044400 ~PLACA ELECTRICA,Italia,Metropolitana,Aéreo,KN,11.0,1492.82
+2026-01-30,84195000,71751 ~ RADIADOR DE AGUA~ GYS-F~ DIMENSI,China,Metropolitana,Courier/Aéreo,U,1.0,4.4
+2026-01-16,84195000,47722908001 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,2561.25
+2026-01-16,84195000,47722908001 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,2561.25
+2026-01-05,84191100,MGWH10-20MDNCLW ~ CALENTAADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,370.0,25307.71
+2026-01-05,84191100,MGWH7-14MDNCLW ~ CALENTADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,400.0,21721.94
+2026-01-05,84191100,MGWH5-10MDNCLW ~ CALENTADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,88.0,4213.39
+2026-01-05,84191100,MGWH7-14MDNCLW-G~ CALEFONT A GAS LICUADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,63.0,3421.2
+2026-01-05,84191100,MGWH13-26EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,2242.67
+2026-01-05,84191100,MGWH10-20EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,7.0,673.94
+2026-01-05,84191100,MGWH10-20MDNCLW ~ CALENTAADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,136.8
+2026-01-13,84195000,VO20532914 ~ INTERCAMBIADOR DE CALOR,Suecia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,165.35
+2026-01-05,84193310,355-1793( ~ SECADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,546.68
+2026-01-26,84193310,257-3226( ~ SECADOR,China,Antofagasta,"Marítima, Fluvial Y Lacustre",U,31.0,1361.4
+2026-01-26,84193320,320-0562( ~ SECADOR,China,Antofagasta,"Marítima, Fluvial Y Lacustre",U,16.0,981.56
+2026-01-23,84193310,563-4534( ~ SECADOR,Estados Unidos de América,Antofagasta,"Marítima, Fluvial Y Lacustre",U,11.0,505.29
+2026-01-19,84193320,320-0562( ~ SECADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,368.5
+2026-01-19,84193310,257-3226( ~ SECADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,101.0,924.59
+2026-01-13,84191100,MGWH5-10MDNCLW-G~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,9666.16
+2026-01-13,84191100,MGWH10-20EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,56.0,5442.33
+2026-01-13,84191100,MGWH10-20MDNCLW ~ CALENTAADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,78.0,5385.42
+2026-01-13,84191100,MGWH7-14MDNCLW ~ CALENTADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,105.0,5755.75
+2026-01-13,84191100,MGWH13-26EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,37.0,4188.04
+2026-01-13,84191100,MGWH13-26MDNCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,1993.9
+2026-01-13,84191100,MGWH5-10MDNCLW ~ CALENTADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,28.0,1353.26
+2026-01-13,84191100,MGWH10-20EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,7.0,680.29
+2026-01-19,84198990,VO22504361 ~ CALENTADOR DE ARRANQUE,Suecia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,238.17
+2026-01-19,84195000,VO24913639 ~ ENFRIADOR DE ACEITE,Suecia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,15.0,266.81
+2026-01-26,84191100,MGWH13-26EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,1352.04
+2026-01-26,84191100,MGWH10-20EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,2902.13
+2026-01-26,84191100,MGWH5-10MDNCLW ~ CALENTADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,269.0,12941.18
+2026-01-26,84191100,MGWH10-20MDNCLW ~ CALENTAADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,79.0,5429.38
+2026-01-26,84191100,MGWH7-14MDNCLW ~ CALENTADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,427.0,23299.07
+2026-01-16,84191100,MGWH7-14MDNCLW-G~ CALEFONT A GAS LICUADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,300.0,16440.41
+2026-01-16,84191100,MGWH7-14MDNCLW-G~ CALEFONT A GAS LICUADO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,290.0,15892.4
+2026-01-16,84191100,MGWH10-20MDNCLW ~ CALENTAADORES DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,675.0,46591.62
+2026-01-16,84191100,MGWH13-26EQPCLW ~ CALENTADOR DE AGUA(CALEFONT),China,San Antonio,"Marítima, Fluvial Y Lacustre",U,11.0,1244.74
+2026-01-23,84198990,4278-5 ~ APLICADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,539.0,38721.5
+2026-01-26,84193900,VO21583789 ~ CAJA DEL FILTRO,Origenes o Destinaciones no precisadas por razones comerciales o militares,Valparaíso,"Marítima, Fluvial Y Lacustre",U,6.0,228.9
+2026-01-09,84198100,SD-3KG ~TOSTADORA DE CAFE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,19167.93
+2026-01-09,84198100,DY-2KG ~TOSTADORA DE CAFE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,14166.52
+2026-01-09,84198100,DY-1KG ~TOSTADORA DE CAFE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,8124.18
+2026-01-09,84198100,EC-500G ~TOSTADORA DE CAFE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1770.29
+2026-01-08,84193390,SIN-CODIGO ~ LIOFILIZADOR~ H.R.-F~ HRC100~SIN,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,31903.49
+2026-01-05,84198100,ST2LX9WL1001A ~CAFETERA,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,11680.62
+2026-01-12,84198990,CMB ~ DIGESTOR~ COLDBOCK-F~ CBM PRO 1,Canadá,Metropolitana,Courier/Aéreo,U,1.0,12983.14
+2026-01-06,84198100,137245 ~PARRILLA,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,28003.17
+2026-01-05,84198100,2686-01-010 ~GABINETE,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,4500.5
+2026-01-12,84196000,YR06182 ~CONCENTRADOR DE OXIGENO,China,Metropolitana,Aéreo,U,1.0,96.99
+2026-01-12,84198990,SIN-CODIGO ~ ENFRIADOR~ COLDBOCK-F~ CA05 (240,Canadá,Metropolitana,Courier/Aéreo,U,1.0,9273.67
+2026-01-26,84195000,1109300P3010 ~INTERCAMBIADOR DE CALOR,Panamá,San Antonio,"Marítima, Fluvial Y Lacustre",U,24.0,943.78
+2026-01-22,84195000,282712S393 ~INTERCAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,607.42
+2026-01-20,84199090,SIN-CODIGO ~DISTRIBUIDOR,China,Metropolitana,Aéreo,KN,270.0,6920.96
+2026-01-23,84198100,2600EX ~MAQUINA DE PALOMITAS DE MAIZ,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,7.0,9446.45
+2026-01-05,84198100,ESTUFA ~ESTUFA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,132.05
+2026-01-05,84198100,VITRINA ~VITRINA DE CALENTAMIENTO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,110.88
+2026-01-05,84198100,EQUIPOBANOMARIA ~EQUIPO BANO MARIA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,114.95
+2026-01-05,84198100,TRABAJADORPAPAS ~TARABAJADOR DE PAPAS FRITAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,111.93
+2026-01-14,84198100,84198100 ~OLLAS ARROCERAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,1222.56
+2026-01-06,84199090,GUIAPILOTOVAPORI~KIT GUIA FLAMA PILTO,México,Metropolitana,Aéreo,KN,1.5,706.64
+2026-01-14,84199090,KITCONJUNTOQUEMA~KINT CONJUNTO QUEMADOR,Estados Unidos de América,Metropolitana,Aéreo,KN,48.8462,9457.28
+2026-01-26,84199090,4199000 ~PILOTO PVR,Estados Unidos de América,Metropolitana,Aéreo,KN,3.7154,1004.49
+2026-01-26,84199090,TERMOCUPLAYPILOT~TERMOCUPLA CON PILOTO ORIFICIO,Estados Unidos de América,Metropolitana,Aéreo,KN,7.2846,1969.38
+2026-01-26,84199090,PILOTASSEMBLYKIT~KIT CONJUNTO PILOTO,Estados Unidos de América,Metropolitana,Aéreo,KN,10.5538,2852.16
+2026-01-27,84199090,KICONJUNTOPILOTO~KITREPARACIONPILOTO,México,Metropolitana,Aéreo,KN,11.4615,3585.92
+2026-01-27,84199090,84199900 ~GUIA DE FLAMA,México,Metropolitana,Aéreo,KN,120.0,3157.04
+2026-01-05,84198990,SIN-CODIGO ~ENFRIADOR DE TUBERIAS,China,Antofagasta,"Marítima, Fluvial Y Lacustre",U,2.0,37463.77
+2026-01-20,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,103074.44
+2026-01-20,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,47891.91
+2026-01-22,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,6693.63
+2026-01-05,84195000,10X9X7 ~INTERCAMBIADOR DE CALOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,29667.87
+2026-01-05,84195000,10X9X7 ~INTERCAMBIADOR DE CALOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,27205.97
+2026-01-16,84198990,F0-BABY ~ BIORREACTOR DE SOBREMESA~ BIONET,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,22120.6
+2026-01-26,84193900,GRT-5 ~ SECADOR POR ASPERSION~ ZHENGZHOU,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,9387.35
+2026-01-28,84199090,SEN-0101 ~ CONJUNTO DE BULBO HUMEDO~ MAHILD,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,79.0,4657.04
+2026-01-07,84193900,DAD-8HTF ~SECADOR DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1844.66
+2026-01-27,84199090,206412499 ~ ESTACION REDUCTORA~ ANDRITZ-F~ W,Holanda,Metropolitana,Aéreo,KN,200.0,56688.63
+2026-01-08,84192000,SUN23-II ~ESTERILIZADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,31.0,18481.16
+2026-01-08,84192000,YS-23L-E ~AUTOCLAVE,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,18.0,15639.48
+2026-01-08,84194000,SIN-CODIGO ~DESTILADOR DE AGUA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,20.0,858.64
+2026-01-20,84191100,23-4862LPG ~CALEFONES~RINNAI~REU-A2426WF~,Japón,Valparaíso,"Marítima, Fluvial Y Lacustre",U,44.0,16641.38
+2026-01-20,84191100,23-4862NG ~CALEFONES~RINNAI~REU-A2,Japón,Valparaíso,"Marítima, Fluvial Y Lacustre",U,34.0,12859.25
+2026-01-06,84195000,1119100XJZ16A ~CONJUNTO ENFRIADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,56.0,1853.46
+2026-01-06,84195000,1119100XJZ16A ~CONJUNTO ENFRIADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,49.0,1816.31
+2026-01-06,84198990,K018-W0-122 ~ENFRIADOR,Japón,San Antonio,"Marítima, Fluvial Y Lacustre",U,27.0,1108.21
+2026-01-26,84195000,1119100XKZ16A ~CONJUNTO ENFRIADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,11.0,1003.3
+2026-01-27,84198990,K018-W0-122 ~ENFRIADOR,Japón,San Antonio,"Marítima, Fluvial Y Lacustre",U,21.0,1124.6
+2026-01-29,84199090,SIN-CODIGO ~ EMBOLO ~ JBT-F~ PARTE EXCLUSIVA,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Courier/Aéreo,KN,59.0,10972.39
+2026-01-22,84198100,308720 ~ BANO MARIA~ WASSERSTROM-F~ CON B,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,866.41
+2026-01-02,84193900,SIN-CODIGO ~MAQUINA DE SECADO~ZHENGZHOU GREAT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,58500.0
+2026-01-21,84195000,INTERCALOR ~INTERCAMBIADOR DE CALOR~VRCOOLER-,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,2.0,22819.23
+2026-01-30,84198990,SIN-CODIGO ~ CONDENSADOR~ INTERNATIONAL AUTO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,97.0,1290.69
+2026-01-06,84198100,CBTE070C-V1 ~ SARTEN,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,17402.09
+2026-01-06,84199090,CAGM072 ~ REJILLA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,5.0,568.36
+2026-01-15,84198100,AFF-300X2400 ~ SELLADOR DE LLAMA,Bélgica,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,356000.61
+2026-01-06,84199090,A-004014 ~ KIT DE REPARACION,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,46.4914,1830.73
+2026-01-15,84198100,9J0887 ~ MAQUINA DE CAFE,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,24.0,37257.99
+2026-01-15,84198100,9J0401 ~ CAFETERA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,11.0,15449.29
+2026-01-15,84198100,CGG091D50N ~ CAFETERA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,6100.06
+2026-01-15,84198100,CGG092D50N ~ MAQUINA DE CAFE,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,9767.06
+2026-01-15,84198100,MGV0925N ~ MAQUINA CAFETERA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,6309.2
+2026-01-15,84198100,MGV0925H ~ CAFETERA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,8412.27
+2026-01-15,84198100,MGV0935NP ~ MAQUINA DE CAFE,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2468.77
+2026-01-15,84198100,MGV0935HP ~ MAQUINA DE CAFE,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2468.77
+2026-01-15,84198100,MGV0926HPW ~ CAFETERA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,27612.87
+2026-01-15,84198100,9J0512 ~ MAQUINA CAFETERA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,6348.61
+2026-01-15,84199090,9J0877 ~ KIT DE REPARACION,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,15.4838,836.3
+2026-01-15,84199090,298524 ~ KIT DE REPARACION,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,166.7741,9007.73
+2026-01-02,84198100,HH-09125026IV-CL~ CAFETERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5148.0,32552.78
+2026-01-09,84198100,MAMC0001610 ~ PLANCHA SOBREMESA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1397.6
+2026-01-09,84198100,MAMC0002030 ~ PLANCHA LISA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2100.36
+2026-01-19,84198100,SR142P00001 ~ FREIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,25.0,20180.12
+2026-01-15,84199090,263248 ~ BOILER,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,22.261,1189.27
+2026-01-12,84195000,4HCH900295R0001 ~ INTERCAMBIADOR DE CALOR,Dinamarca,Metropolitana,Aéreo,U,4.0,29753.92
+2026-01-14,84199090,FWEGSKT-DR ~ CANALETA,Estados Unidos de América,Metropolitana,Aéreo,KN,4.5817,908.91
+2026-01-16,84198100,HH-09125026IV-CL~ CAFETERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10296.0,65925.13
+2026-01-21,84199090,87.01.097 ~ GENERADOR DE VAPOR,Alemania,Metropolitana,Aéreo,KN,63.2394,6638.87
+2026-01-21,84199090,56.00.618S ~ LLAVE DE BOLA,Alemania,Metropolitana,Aéreo,KN,123.8279,12999.45
+2026-01-21,84199090,42.00.269P ~ MODULO OPERADOR,Alemania,Metropolitana,Aéreo,KN,42.934,4507.26
+2026-01-19,84199090,256.496.00 ~ KIT MOTOR,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,47.2586,1063.68
+2026-01-19,84199090,571.005.00 ~ CONTROL DE LLAMA,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,30.7556,692.24
+2026-01-19,84199090,571.009.00 ~ VALVULA DE GAS,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,23.5043,529.03
+2026-01-19,84199090,256.601.00 ~ KIT MATENCION,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,15.2778,343.86
+2026-01-26,84198100,XPH15500452 ~ FREIDORA,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,15557.69
+2026-01-26,84198100,E4SST305HEU1SWEU~ HORNO,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,4771.32
+2026-01-26,84198100,E4SST305HEU1SWEU~ HORNO,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,4852.45
+2026-01-22,84198100,HH-09125026IV-CL~ CAFETERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15444.0,97414.13
+2026-01-30,84198100,HH-09125026IV-CL~ CAFETERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,232.0,1470.15
+2026-01-22,84199090,N0700139 ~ TRANSMISOR DE CONDUCTIVIDAD,Holanda,Metropolitana,Courier/Aéreo,KN,12.3555,1441.51
+2026-01-22,84199090,N0701186 ~ VALVULA,Holanda,Metropolitana,Courier/Aéreo,KN,27.4545,3203.11
+2026-01-28,84198100,PM8IE150 ~ MARMITA RECTANGULAR,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,5015.3
+2026-01-28,84198100,MA10401055300 ~ SALAMANDRA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,525.47
+2026-01-29,84199090,60.76.500 ~ COMBI-DUO,Alemania,Metropolitana,Aéreo,KN,6.0166,598.68
+2026-01-29,84199090,60.76.500 ~ COMBI-DUO,Alemania,Metropolitana,Aéreo,KN,42.7534,4254.14
+2026-01-27,84195000,K0N1425C ~ INTERCAMBIADOR DE CALOR,Italia,Metropolitana,Aéreo,U,2.0,1242.8
+2026-01-27,84199090,KVL1037A ~ KIT PARA REPARACION,Italia,Metropolitana,Aéreo,KN,4.4072,390.1
+2026-01-27,84199090,KVL1037A ~ KIT PARA REPARACION,Italia,Metropolitana,Aéreo,KN,9.2668,820.25
+2026-01-27,84195000,K0N1422D ~ INTERCAMBIADOR DE CALOR,Italia,Metropolitana,Aéreo,U,2.0,994.24
+2026-01-27,84199090,KVL1183A ~ BRAZO DE LAVADO,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,3.1996,283.08
+2026-01-30,84199090,BEA00076 ~ SOPORTE DE CARRO RODILLO,Estados Unidos de América,Metropolitana,Aéreo,KN,55.9,13987.6
+2026-01-30,84199090,BEA00072 ~ SOPORTE DE CARRO RODILLO,Estados Unidos de América,Metropolitana,Aéreo,KN,13.5,3376.74
+2026-01-30,84199090,BEA00030 ~ EJE,Estados Unidos de América,Metropolitana,Aéreo,KN,3.52,881.64
+2026-01-27,84199090,84199090 ~KIT PRENSA,Italia,Metropolitana,Aéreo,KN,15.8308,2156.72
+2026-01-07,84198990,8105100-SF01 ~CONDENSADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,50.0,565.98
+2026-01-02,84198990,A6398350800 ~CONDENSADOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Valparaíso,"Marítima, Fluvial Y Lacustre",U,186.0,4794.66
+2026-01-08,84198920,A000830220464 ~EVAPORADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,630.5
+2026-01-08,84195000,A9615000602 ~INTERCOOLER,Origenes o Destinaciones no precisadas por razones comerciales o militares,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,886.91
+2026-01-02,84198990,884600K390 ~CONDENSADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,4.0,1056.58
+2026-01-12,84195000,1794011100 ~ INTERCAMBIADOR DE CALOR~ TOYOTA-,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,578.75
+2026-01-06,84195000,123520 ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,1669.89
+2026-01-06,84195000,100184 ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,1252.42
+2026-01-12,84195000,8890645225 ~INTERCAMBIADORES DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,27.0,1092.59
+2026-01-09,84198920,C00086364 ~EVAPORADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,481.0,923.82
+2026-01-09,84199090,C00048272 ~CONDENSADORES,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,36.5154,961.26
+2026-01-14,84198990,DDEA4711409075 ~CONDENSADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,6666.18
+2026-01-14,84198990,BOAGR647001 ~CONDENSADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,502.38
+2026-01-14,84198920,BOAN9383001 ~EVAPORADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,753.2
+2026-01-12,84198990,884A0-02550 ~CONDENSADOR,Brasil,Los Andes,Carretero / Terrestre,U,44.0,1168.36
+2026-01-09,84198990,60117914 ~CONDENSADORES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,78.0,4427.77
+2026-01-13,84195000,31237AA100 ~ENFRIADOR DE ACEITE~ SUBARU-F~ PA,Japón,San Antonio,"Marítima, Fluvial Y Lacustre",U,80.0,1016.93
+2026-01-13,84198990,921004JA2A ~CONDENSADORES,México,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,900.95
+2026-01-13,84198990,921004JA2A ~CONDENSADORES,México,San Antonio,"Marítima, Fluvial Y Lacustre",U,7.0,541.93
+2026-01-16,84198990,8846010320 ~CONDENSADORES~ MITSUI-F~ PARA EQU,Japón,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,922.78
+2026-01-16,84198990,884600K350 ~CONDENSADOR~ MITSUI-F~ PARA ACON,Japón,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,836.94
+2026-01-13,84199090,BL0T2CLHH2 ~CILINDRO,Italia,Metropolitana,Aéreo,KN,12.0,1631.97
+2026-01-19,84198920,S57375703000 ~EVAPORADOR,Alemania,Metropolitana,Aéreo,U,5.0,5083.08
+2026-01-20,84198990,921007719R ~ CONDENSADORES~ RENAULT~ PARA SIS,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,625.36
+2026-01-23,84198990,K001140029 ~CONDENSADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,71.0,852.89
+2026-01-20,84198990,940184 ~CONDENSADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,32.17
+2026-01-27,84195000,A0004301269 ~INTERCAMBIADORES DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Valparaíso,"Marítima, Fluvial Y Lacustre",U,12.0,907.6
+2026-01-30,84198990,8846010320 ~CONDENSADORES~ MITSUI-F~ PARA EQU,Japón,San Antonio,"Marítima, Fluvial Y Lacustre",U,56.0,1009.79
+2026-01-28,84198990,A22-72459-000 ~CONDENSADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,3826.4
+2026-01-28,84199090,A22-72870-000 ~CONDENSADOR,México,San Antonio,"Marítima, Fluvial Y Lacustre",KN,62.5231,2115.29
+2026-01-29,84198990,MF39043 ~TUERCAS,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,36.0,716.27
+2026-01-29,84198990,MOD1E6068 ~CONDENSADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,14.0,1991.3
+2026-01-29,84198990,A22-72462-000 ~CONDENSADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,1364.18
+2026-01-29,84198920,BOAFZ671001 ~EVAPORADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,86.0,898.11
+2026-01-26,84198920,ACP0656300 ~EVAPORADORES,Francia,Los Andes,Carretero / Terrestre,U,46.0,1268.95
+2026-01-28,84195000,FULK3957 ~INTERCAMBIADORES DE CALOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,2203.43
+2026-01-28,84198920,VCCT1001837R ~EVAPORADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,18.0,1606.73
+2026-01-26,84198990,73210XC00A ~CONDENSADORES,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,131.09
+2026-01-28,84198990,884600K390 ~CONDENSADOR DE AIRE,Argentina,Los Andes,Carretero / Terrestre,U,4.0,1047.21
+2026-01-29,84198990,926001JA1A ~COMPRESOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,329.38
+2026-01-26,84193400,ESSICC.100 ~SECADERO,Italia,Talcahuano,"Marítima, Fluvial Y Lacustre",U,8.0,319977.52
+2026-01-08,84199090,S100M001 ~TURBINA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,290.29,6016.59
+2026-01-22,84193400,ESSICC.100 ~SECADERO,Italia,Talcahuano,"Marítima, Fluvial Y Lacustre",U,4.0,159637.57
+2026-01-22,84193400,ESSICC.100 ~SECADERO,Italia,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,39909.39
+2026-01-22,84193400,ESSICC.100 ~SECADERO,Italia,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,39909.39
+2026-01-06,84195000,271115 ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,90394.8
+2026-01-19,84199090,BL01521-5099-03 ~BATERIA DE VAPOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,273.6,17678.88
+2026-01-19,84199090,BL01521-5099-02 ~BATERIA DE VAPOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",KN,196.4,12689.6
+2026-01-07,84195000,4103813 ~ENFRIADOR DE ACEITE,Estados Unidos de América,Metropolitana,Aéreo,U,2.0,2010.11
+2026-01-05,84195000,Y-01508204 ~ENFRIADOR DE ACEITE,Estados Unidos de América,Metropolitana,Courier/Aéreo,U,3.0,5679.72
+2026-01-16,84199090,MOD.844 ~PREDISTRIBUIDOR DE FASE,Brasil,Los Andes,Carretero / Terrestre,KN,112.18,10982.59
+2026-01-16,84199090,MOD.818 ~SOPORTE DE LECHOS,Brasil,Los Andes,Carretero / Terrestre,KN,111.58,10924.6
+2026-01-16,84199090,MOD.835 ~DISPERSOR METALICO,Brasil,Los Andes,Carretero / Terrestre,KN,150.29,14713.82
+2026-01-16,84199090,MOD.19 ~ANILLO,Brasil,Los Andes,Carretero / Terrestre,KN,163.95,16051.51
+2026-01-20,84199090,104-105DE ~FUNDA AISLANTE,Canadá,Metropolitana,Aéreo,KN,41.0,15543.93
+2026-01-22,84199090,1409007 ~PLACAS,Rumania,San Antonio,"Marítima, Fluvial Y Lacustre",KN,923.8462,111450.25
+2026-01-19,84195000,301724970 ~INTERCAMBIADOR DE CALOR,Canadá,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,23664.72
+2026-01-16,84198990,EV/APO- ~VAPORIZADOR AMBIENTAL,Argentina,Los Andes,Carretero / Terrestre,U,6.0,59561.53
+2026-01-15,84198990,EV/APO- ~VAPORIZADOR AMBIENTAL,Argentina,Los Andes,Carretero / Terrestre,U,2.0,19855.0
+2026-01-22,84199090,SIN-CODIGO ~TAPA DE ALIMENTACION,España,Metropolitana,Aéreo,KN,30.8154,4558.62
+2026-01-22,84199090,SIN-CODIGO ~TAPA DE INVERSION,España,Metropolitana,Aéreo,KN,38.0,5621.48
+2026-01-28,84199090,SIN-CODIGO ~LINEA DE RETORNO,Argentina,Metropolitana,Courier/Aéreo,KN,0.4615,792.01
+2026-01-06,84198990,MCP-40 ~INCUBADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,6327.97
+2026-01-13,84198100,SM025AE2F08AS ~MAQUINA DE CAFE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,8276.28
+2026-01-13,84198100,SM026AEF08AS ~MAQUINA DE CAFE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,8603.89
+2026-01-05,84198100,MAURE18VOL ~MAQUINAS DE CAFE,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,4130.35
+2026-01-05,84199090,AMDXS00ONDD ~MOLINILLO,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,27.4231,2100.43
+2026-01-05,84199090,98030000000702 ~SET DE CALDERA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,12.7077,973.31
+2026-01-05,84199090,980400000050001 ~DISPENSADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,79.0308,6053.57
+2026-01-26,84198990,MC000243 ~INCUBADOR,República Checa,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,16159.8
+2026-01-26,84198990,MC000238 ~INCUBADOR,República Checa,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,29533.83
+2026-01-26,84193900,MC000212 ~SECADOR,República Checa,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2875.74
+2026-01-12,84199090,7368501 ~PANEL ELECTRICO,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,1.7308,656.96
+2026-01-12,84199090,7340301 ~PANEL ELECTRICO,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,2.0923,795.73
+2026-01-15,84199090,264393 ~UNIDAD DE INFUSION,Italia,Metropolitana,Aéreo,KN,22.65,10412.45
+2026-01-14,84195000,1002307516 ~TERMOCAMBIADOR,Alemania,Metropolitana,Courier/Aéreo,U,1.0,4085.14
+2026-01-20,84193900,SHS21600FL ~SECADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,439236.34
+2026-01-16,84198100,YITRO ~MAQUINAS DE CAFE,España,Metropolitana,Aéreo,U,1.0,7593.4
+2026-01-16,84195000,02646071000 ~INTERCAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,2276.34
+2026-01-13,84198100,HC4B ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,204.0,36887.18
+2026-01-13,84198100,HC4BV ~HORNO CONVECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,204.0,40180.68
+2026-01-13,84199090,HC01 ~BANDEJAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,684.0,4601.21
+2026-01-02,84198100,6EI168 ~FREIDORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,6022.1
+2026-01-02,84198100,6EI169 ~FREIDORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,250.0,14242.9
+2026-01-02,84198100,6EH19 ~VITRINA DE CALENTAMIENTO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,35.0,2126.69
+2026-01-02,84198100,6EH19N ~VITRINA DE CALENTAMIENTO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,35.0,2126.69
+2026-01-02,84198100,6EH19I ~VITRINA DE CALENTAMIENTO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,35.0,2126.69
+2026-01-02,84199090,PARTBOTTOMPLATE ~PLACA INFERIOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,129.96,552.39
+2026-01-02,84199090,PARTTOPPLATE ~PLACA SUPERIOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,200.04,850.24
+2026-01-06,84199090,2251191 ~ ELEMENTO~ SCANIA-F~ 2251191~ PAR,Suecia,Metropolitana,Aéreo,KN,2.42,335.03
+2026-01-12,84195000,3188838 ~INTERCAMBIADORES DE CALOR,Suecia,Metropolitana,Aéreo,U,23.0,2353.74
+2026-01-12,84199090,2251191 ~ELEMENTO,Suecia,Metropolitana,Aéreo,KN,2.96,639.0
+2026-01-12,84195000,KK12-BCV-421 ~INTERCAMBIADOR DE CALOR,Alemania,Metropolitana,Aéreo,U,6.0,17443.07
+2026-01-19,84195000,1753112 ~ ENFRIADOR ACEITE~ SCANIA-F~ 1753,Suecia,Metropolitana,Aéreo,U,2.0,535.98
+2026-01-23,84199090,SIN-CODIGO ~ KIT DE REPARACION~ PAHARPUR-F~ D,India,Metropolitana,Aéreo,KN,170.0,8606.45
+2026-01-28,84199090,2251191 ~ ELEMENTO INTERCCION~ SCANIA-F~ 2,Suecia,Metropolitana,Aéreo,KN,2.42,328.83
+2026-01-28,84199090,07-23109 ~ SENSOR DE TEMPERATURA~ BCC-F~ PT,Suecia,Metropolitana,Aéreo,KN,0.024,92.26
+2026-01-26,84195000,SINCOD ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,9100.0
+2026-01-21,84198990,SIN-CODIGO ~INCUBADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,554.18
+2026-01-21,84198990,SIN-CODIGO ~HORNO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,804.21
+2026-01-21,84198919,SIN-CODIGO ~CALENTADOR LIQUIDO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,85.17
+2026-01-21,84194000,SIN-CODIGO ~DESTILADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,1205.26
+2026-01-21,84198990,SIN-CODIGO ~HORNO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,1209.8
+2026-01-05,84195000,VO22924839 ~ CAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,2464.06
+2026-01-02,84193310,355-1793( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,4.0,550.78
+2026-01-04,84193310,355-1793( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,77.0,734.08
+2026-01-06,84193310,563-4534( ~ SECADOR,China,Metropolitana,Aéreo,U,1.0,60.43
+2026-01-08,84193320,320-0562( ~ SECADOR,China,Metropolitana,Aéreo,U,6.0,448.18
+2026-01-08,84193310,355-1793( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,6.0,867.89
+2026-01-12,84193320,320-0562( ~ SECADOR,México,Metropolitana,Aéreo,U,6.0,388.82
+2026-01-11,84193320,320-0562( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,5.0,324.26
+2026-01-18,84193310,563-4534( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,14.0,677.44
+2026-01-22,84198990,139.872 ~ CALENTADOR DE AIRE,Suiza,Metropolitana,Aéreo,U,1.0,331.78
+2026-01-22,84195000,100344692 ~ ENFRIADOR DE AIRE Y AGUA,Suecia,Metropolitana,Aéreo,U,1.0,51063.61
+2026-01-25,84193310,563-4534( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,5.0,241.37
+2026-01-25,84193310,563-4534( ~ SECADOR,Estados Unidos de América,Metropolitana,Aéreo,U,18.0,868.92
+2026-01-27,84195000,F2E01909524 ~ INTERCAMBIADOR DE CALOR,Alemania,Metropolitana,Aéreo,U,1.0,4566.51
+2026-01-29,84198919,142.641. ~ SISTEMA HOTWIND,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,2.0,1834.78
+2026-01-05,84199090,6028450 ~ CARRIL ANTIVIBRACION~KUMERA-F~ C,Finlandia,Metropolitana,Aéreo,KN,14.0,4730.36
+2026-01-06,84198911,SIN-CODIGO ~AUTOCLAVE,Hungria,Metropolitana,Aéreo,U,1.0,44363.0
+2026-01-06,84198919,SIN-CODIGO ~AUTOCLAVE,Hungria,Metropolitana,Aéreo,U,2.0,17736.6
+2026-01-12,84198920,566-07-81102 ~EVAPORADOR,China,Metropolitana,Courier/Aéreo,U,2.0,6006.33
+2026-01-08,84198990,LTV082.52.40001 ~AUTOCLAVE DIGESTOR,Thailandia,Metropolitana,Aéreo,U,1.0,591.75
+2026-01-12,84195000,SIN-CODIGO ~ INTERCAMBIADOR DE CALOR~ KELVION,Alemania,Metropolitana,Aéreo,U,1.0,23652.75
+2026-01-15,84195000,101191 ~INTERCAMBIADOR DE CALOR,Dinamarca,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,7186.88
+2026-01-15,84195000,101191 ~INTERCAMBIADOR DE CALOR,Dinamarca,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,3593.44
+2026-01-16,84198990,CSP-110MW-125 ~TRANSFORMADOR,España,Metropolitana,Aéreo,U,1.0,117460.5
+2026-01-22,84198990,INCUBATOR ~INCUBADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1296.5
+2026-01-21,84198990,CSP-110MW-127 ~ TUERCAS ~ J.LANFRANCO-F~ R1.3 12,Francia,Metropolitana,Aéreo,U,1.0,61925.27
+2026-01-21,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Francia,Metropolitana,Aéreo,U,1.0,16180.28
+2026-01-26,84195000,DZ101011 ~INTERCAMBIADORES DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Los Andes,Carretero / Terrestre,U,466.0,5090.64
+2026-01-26,84198990,CSP-110MW-128 ~CONVERTIDOR DE SENAL,Holanda,Metropolitana,Aéreo,U,1.0,11735.17
+2026-01-29,84199090,SIN-CODIGO ~ KIT PARA REPARACION~ T-F~ COMPUE,Italia,Metropolitana,Courier/Aéreo,KN,3.1077,3949.46
+2026-01-15,84198100,XS710023P3AAAA ~ APARATO PARA COCCION DE ALIMENTO,Alemania,Metropolitana,Aéreo,U,1.0,29242.59
+2026-01-19,84198100,22.211.222 ~ MAQUINA DE CAFE EXPRESO~ LA MARZ,Italia,Metropolitana,Aéreo,U,4.0,22523.46
+2026-01-20,84199090,2064063 ~UNIDAD QUEMADOR AIRE CALIENTE,Alemania,Metropolitana,Aéreo,KN,10.0615,1443.91
+2026-01-20,84199090,2064007 ~INTERCAMBIADOR DE CALOR,Alemania,Metropolitana,Aéreo,KN,16.9462,2432.57
+2026-01-30,84198100,PSC238-50HZ ~CALENTADOR DE ALIMENTOS,Estados Unidos de América,Valparaíso,"Marítima, Fluvial Y Lacustre",U,7.0,4851.53
+2026-01-14,84198100,SIN-CODIGO ~CALENTADOR,Estados Unidos de América,Metropolitana,Courier/Aéreo,U,1.0,4836.03
+2026-01-14,84199090,SIN-CODIGO ~CUBIERTA,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,1.6462,2341.28
+2026-01-27,84198990,SIN-CODIGO ~COMPROBADOR DE DISOLUCION,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,12981.21
+2026-01-27,84198990,SIN-CODIGO ~COMPROBADOR DE DISOLUCION,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,16765.83
+2026-01-23,84199090,SIN-CODIGO ~ QUEMADORES~ FACMA~ NOVA 15 - AUV,Italia,Talcahuano,"Marítima, Fluvial Y Lacustre",KN,56.5385,1456.46
+2026-01-23,84193900,SIN-CODIGO ~SECADORES DE PULVERIZACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,1986.45
+2026-01-16,84198990,RA13 ~ PISTOLA DE CALOR~ ZHEJIANG-F~ EL,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4000.0,18548.0
+2026-01-21,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1951.71
+2026-01-24,84198100,SIN-CODIGO ~ MAQUINA DISPENSADORA DE BEBIDA~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,448.7
+2026-01-28,84191900,SIN-CODIGO ~CALENTADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,215.62
+2026-01-28,84198990,NAGD86155 ~SET SOLDADURA DE PLASTICO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,270.0,1717.42
+2026-01-28,84198990,RHUF65880 ~SET SOLDADURA DE PLASTICO,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,1001.05
+2026-01-16,84198100,G3211A ~MAQUINA DE CAFE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,3258.0
+2026-01-12,84191200,APGC-470-1800/58~CALENTADOR SOLAR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,4146.61
+2026-01-12,84191200,APGC-470-1800/58~CALENTADOR SOLAR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,18.0,3994.53
+2026-01-12,84191200,APGC-470-1800/58~CALENTADOR SOLAR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,19.0,4662.84
+2026-01-12,84199090,350MMX3 ~COLECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,450.0,3226.6
+2026-01-12,84199090,5LGS-TANK ~ESTANQUE DE DEPOSITO,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,70.0,732.93
+2026-01-26,84198990,WAX-MELTER ~FUNDIDOR DE CERA,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,20.0,2652.16
+2026-01-27,84192000,SIN-CODIGO ~ESTERILIZADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,859.38
+2026-01-15,84191200,SIN-CODIGO ~ CALENTADOR DE AGUA SOLAR~ JIAXIN,China,Talcahuano,"Marítima, Fluvial Y Lacustre",U,102.0,37527.76
+2026-01-21,84195000,SIN-CODIGO ~INTERCAMBIADORES DE CALOR,República Checa,Talcahuano,"Marítima, Fluvial Y Lacustre",U,1.0,451470.93
+2026-01-07,84199090,400631900 ~CUBIERTA ENFRIADOR,Reino Unido,Metropolitana,Aéreo,KN,9.5846,3145.08
+2026-01-05,84198990,R116673F2 ~ CALENTADOR~ JOY GLOBAL-F~ R11667,Alemania,Antofagasta,Aéreo,U,2.0,32176.31
+2026-01-06,84195000,554359300 ~ENFRIADOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,1822.0
+2026-01-06,84195000,58B-03-00120 ~ ENFRIADOR~ KOMATSU~ DE METAL COM,Estados Unidos de América,Antofagasta,Aéreo,U,1.0,10682.82
+2026-01-13,84195000,99958240 ~ ENFRIADOR DE ACEITE~ KOMATSU-F~,Alemania,Antofagasta,Aéreo,U,6.0,77528.96
+2026-01-12,84195000,4916621 ~ ENFRIADOR~ CUMMINS~ DE METAL COM,Estados Unidos de América,Antofagasta,Aéreo,U,1.0,1031.4
+2026-01-15,84199090,400631900 ~CUBIERTA ENFRIADOR,Reino Unido,Metropolitana,Aéreo,KN,23.8769,6090.66
+2026-01-14,84195000,4916621 ~ENFRIADOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,1057.53
+2026-01-15,84195000,8020707-00 ~ENFRIADOR,China,Metropolitana,Aéreo,U,1.0,5185.6
+2026-01-14,84195000,554359300 ~ ENFRIADOR~ CUMMINS~ DE METAL COM,Estados Unidos de América,Antofagasta,Aéreo,U,4.0,6720.69
+2026-01-16,84195000,438189500 ~ENFRIADOR,Estados Unidos de América,Valparaíso,"Marítima, Fluvial Y Lacustre",U,4.0,9057.52
+2026-01-22,84195000,8020707-00 ~ENFRIADOR,Alemania,Metropolitana,Aéreo,U,1.0,5313.7
+2026-01-16,84195000,554359300 ~ENFRIADOR,Estados Unidos de América,Metropolitana,Aéreo,U,4.0,7442.17
+2026-01-16,84195000,554359300 ~ENFRIADOR,Estados Unidos de América,Metropolitana,Aéreo,U,2.0,3721.09
+2026-01-21,84195000,198-03-75600 ~ENFRIADOR DE ACEITE,Japón,Metropolitana,Aéreo,U,1.0,10642.56
+2026-01-21,84195000,195-03-61270 ~ENFRIADOR,Japón,Metropolitana,Aéreo,U,1.0,1743.91
+2026-01-19,84195000,58B-03-00120 ~ ENFRIADOR~ KOMATSU~ DE METAL COM,Estados Unidos de América,Antofagasta,Aéreo,U,1.0,10507.75
+2026-01-19,84195000,PB9796 ~ INTERCAMBIADOR DE CALOR~ KOMATSU,Estados Unidos de América,Antofagasta,Aéreo,U,1.0,8975.83
+2026-01-19,84195000,PB9796 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,9100.0
+2026-01-20,84195000,554359300 ~ENFRIADOR,Estados Unidos de América,Metropolitana,Aéreo,U,21.0,36772.49
+2026-01-22,84195000,4965487 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,17.0,777.98
+2026-01-23,84198990,160715 ~CICLADOR BATERIA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,13110.27
+2026-01-23,84198990,160716 ~CICLADOR BATERIA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,20169.64
+2026-01-23,84195000,23J-03-13040 ~ ENFRIADOR DE ACEITE~ KOMATSU-F~,Estados Unidos de América,Antofagasta,Aéreo,U,1.0,1545.3
+2026-01-30,84191200,SIN-CODIGO ~CALENTADORES,China,Antofagasta,"Marítima, Fluvial Y Lacustre",U,119.0,22891.0
+2026-01-28,84195000,23B-03-73141 ~RADIADOR,Japón,Metropolitana,Aéreo,U,1.0,2098.54
+2026-01-28,84195000,561-03-81660 ~RADIADOR,Japón,Metropolitana,Aéreo,U,1.0,5506.34
+2026-01-29,84195000,430265400 ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,2246.8
+2026-01-30,84195000,A053H800 ~RADIADOR,Reino Unido,Metropolitana,Aéreo,U,1.0,1284.55
+2026-01-30,84195000,561132300 ~ INTERCAMBIADOR DE CALOR~ TAYLOR-,Estados Unidos de América,Antofagasta,Aéreo,U,3.0,1889.47
+2026-01-21,84198990,P764337176 ~KIT SISTEMA DE VACIO,Estados Unidos de América,Metropolitana,Aéreo,U,15.0,29640.97
+2026-01-21,84198990,DJ060144131 ~GABINETE DE CALENTAMIENTO,Estados Unidos de América,Metropolitana,Aéreo,U,3.0,15230.66
+2026-01-27,84199090,P146675103 ~CONJUNTO PANEL,México,Metropolitana,Courier/Aéreo,KN,11.2769,4075.61
+2026-01-26,84198990,BSH1001-E ~ EQUIPO DE BANO SECO~ DIMARCO-F~,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,485.53
+2026-01-28,84198990,480116 ~ BLOQUE SIMPLE~ CORNING-F~ 480116,Brasil,Metropolitana,Aéreo,U,12.0,1079.84
+2026-01-29,84198990,SIN-CODIGO ~ENFRIADOR DE ACEITE,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,1555.85
+2026-01-09,84198990,077314 ~SATURADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,708.48
+2026-01-09,84198990,008805 ~SONDA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,1186.14
+2026-01-09,84198990,089898 ~DISPENSADORES DE CERVEZA FRIA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,2666.33
+2026-01-09,84198990,089908 ~DISPENSADORES DE CERVEZA FRIA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,761.81
+2026-01-09,84198990,089891 ~DISPENSADORES DE CERVEZA FRIA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1396.65
+2026-01-09,84199090,036308 ~PATA DE COLUMNA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,29.63,863.35
+2026-01-09,84199090,086927 ~PATA DE COLUMNA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,32.84,956.83
+2026-01-09,84199090,057318 ~PLACA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,31.73,924.3
+2026-01-09,84199090,031853 ~TUBOS DE ALTA PRESION,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,38.57,1123.67
+2026-01-09,84199090,038488 ~BANDEJAS DE RESIDUOS,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,18.43,537.08
+2026-01-09,84199090,041738 ~ANTIESPUMADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,19.91,816.42
+2026-01-09,84199090,113926 ~CABEZAL,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,19.17,558.61
+2026-01-09,84199090,087275 ~MANGO,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,47.94,1396.65
+2026-01-09,84199090,070577 ~DISTANCIADOR,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,35.85,1044.44
+2026-01-09,84199090,SINCODIGO ~CABEZAL,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,24.7,719.73
+2026-01-26,84199090,ME70045 ~SET DE MANTENCION,Reino Unido,Metropolitana,Aéreo,KN,0.22,1442.21
+2026-01-26,84199090,ME70045 ~SET DE MANTENCION,Reino Unido,Metropolitana,Aéreo,KN,0.22,721.11
+2026-01-20,84198990,90077585 ~APARATO TOSTADOR DE CAFE,Reino Unido,Metropolitana,Aéreo,U,8.0,48937.09
+2026-01-26,84199090,ME24188 ~TARJETA ELECTRONICA,Alemania,Metropolitana,Aéreo,KN,0.7,2821.93
+2026-01-26,84199090,ME79010 ~TARJETA ELECTRONICA,Alemania,Metropolitana,Aéreo,KN,0.413,1444.62
+2026-01-26,84199090,ME79020 ~TARJETA ELECTRONICA,Alemania,Metropolitana,Aéreo,KN,0.127,963.08
+2026-01-26,84199090,ME79030 ~TARJETA ELECTRONICA,Alemania,Metropolitana,Aéreo,KN,1.429,684.25
+2026-01-26,84199090,ME41965 ~MODULO GENERADOR,Alemania,Metropolitana,Aéreo,KN,1.076,641.78
+2026-01-26,84199090,ME04520 ~BANDEJAS,Alemania,Metropolitana,Aéreo,KN,1.822,847.7
+2026-01-26,84199090,ME00230 ~BANDEJAS,Alemania,Metropolitana,Aéreo,KN,0.522,315.55
+2026-01-16,84194000,DYE ~EQUIPO DE DESTILACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,3748.35
+2026-01-08,84198100,MCRV32-07919 ~MAQUINA PARA PREPARACION,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,3440.32
+2026-01-08,84198100,MCRV12-07421 ~MAQUINA PARA PREPARACION,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,17573.55
+2026-01-08,84199090,10700999 ~KIT TARJETA DE POTENCIA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,30.2846,1385.75
+2026-01-10,84199090,MEMBRANEZHONGSHA~MEMBRANAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,1186.79,13809.19
+2026-01-10,84199090,HEATERPARTSZHONG~CONECTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,1825.11,10996.58
+2026-01-10,84199090,ENTRADASHENZXEN ~CONECTORDE ENTRADA,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,1103.2,12262.01
+2026-01-06,84198100,GRECA240RU ~CAFETERA,Colombia,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,365.18
+2026-01-05,84198990,TSA/MB93721-0990~ REGULADOR~ TVH PARTS CO-F~ TSA/M,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,445.16
+2026-01-07,84198990,954/40082500325 ~VAPORIZADOR REGULADOR,China,Metropolitana,Courier/Aéreo,U,1.0,486.8
+2026-01-14,84199090,9680219720 ~CALENTADOR METALICO,Italia,Metropolitana,Aéreo,KN,4.0,1051.06
+2026-01-16,84195000,NX0500SA ~INTERCAMBIADOR DE CALOR,México,Metropolitana,Aéreo,U,1.0,639.97
+2026-01-27,84195000,T15-MFM ~INTERCAMBIADORES DE CALOR,Suecia,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,29149.09
+2026-01-08,84198100,ET-YP-1C1 ~PARRILLA ELECTRICA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,1464.13
+2026-01-08,84198100,ET-POP6A-R ~COCEDORA DE PALOMITAS DE MAIZ,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,1384.56
+2026-01-08,84198100,ET-POP16A ~COCEDORA DE PALOMITAS DE MAIZ,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,1362.28
+2026-01-08,84198100,ET-HDS-1B ~CALENTADORES DE ALIMENTOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,466.83
+2026-01-05,84198990,SIN-CODIGO ~FERMENTADOR ISOBARICO,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,1.0,4745.0
+2026-01-23,84198990,HMS1000ML ~MANTO CALEFACTOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,847.03
+2026-01-05,84199090,OCB213 ~SONDA DE NUCLEO,Italia,Metropolitana,Courier/Aéreo,KN,1.0692,363.99
+2026-01-05,84199090,OCB250 ~VALVULA MOTORIZADA,Italia,Metropolitana,Courier/Aéreo,KN,3.8846,1324.38
+2026-01-05,84199090,OCB546 ~PLACA BASE ELECTRONICA,Italia,Metropolitana,Courier/Aéreo,KN,4.3923,1498.24
+2026-01-19,84199090,0CK88X ~PLACA ELECTRONICA,Italia,Metropolitana,Courier/Aéreo,KN,2.5615,564.02
+2026-01-19,84199090,0CBAQH ~RELE AUXILIAR,Italia,Metropolitana,Courier/Aéreo,KN,7.5,1651.77
+2026-01-19,84199090,006681 ~RESISTENCIA ELECTRONICA,Rumania,Metropolitana,Courier/Aéreo,KN,2.8846,634.7
+2026-01-19,84199090,0CBAMA ~JUEGO DE REPARACION,Rumania,Metropolitana,Courier/Aéreo,KN,6.7385,1483.51
+2026-01-12,84195000,3313390 ~INTERCAMBIADOR DE CALOR~RITTAL-F~,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,20092.07
+2026-01-15,84198990,LINEAPRECALENTA ~LINEA DE PRECALENTAMIENTO~RAILTEC,México,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2688.2
+2026-01-08,84198100,SIN_CODIGO ~ VITRINA DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,1898.59
+2026-01-16,84193400,SIN_CODIGO ~ SECADOR DE SEMILLAS,Estados Unidos de América,Arica,"Marítima, Fluvial Y Lacustre",U,1.0,393367.8
+2026-01-05,84195000,8W0145805AD ~ INTERCOOLER,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,120.78
+2026-01-07,84195000,1373-0002 ~ ENFIRADOR DE COMBUSTIBLE,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,4122.04
+2026-01-07,84192000,PF10717 ~ LAVADORA,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,4.0,119003.47
+2026-01-05,84199090,39301AS ~ RECIPIENTE,Alemania,Metropolitana,Aéreo,KN,1.4618,516.71
+2026-01-02,84195000,SIN_CODIGO ~ RADIADOR DE ACEITE,Brasil,Metropolitana,Aéreo,U,4.0,815.86
+2026-01-02,84195000,SIN_CODIGO ~ RADIADOR DE ACEITE,Brasil,Metropolitana,Aéreo,U,3.0,978.2
+2026-01-09,84198990,129580 ~ DISPENSADOR DE CERVEZA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,17113.69
+2026-01-09,84198990,129578 ~ DISPENSADOR DE CERVEZA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,9400.48
+2026-01-09,84198990,129582 ~ DISPENSADOR DE CERVEZA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,50.0,75384.57
+2026-01-19,84192000,94841 ~ MAQ. LAVADORA DESINFECTADORA,Dinamarca,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,181243.94
+2026-01-05,84195000,2233495 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,5.0,7267.35
+2026-01-05,84195000,2148458 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,2.0,2159.12
+2026-01-09,84198990,131504 ~ MAQUINA DISPENSADORA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,27008.54
+2026-01-09,84199090,111496 ~ KIT DE INSTALACION,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,146.159,8419.63
+2026-01-09,84198990,131506 ~ MAQUINA DISPENSADORA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,9.0,29044.94
+2026-01-09,84199090,112488 ~ KIT DE INSTALACION,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,114.9142,6619.75
+2026-01-08,84199090,10133-52 ~ CASSETTE DE ESTERILIZACION,China,Metropolitana,Aéreo,KN,261.0,88355.96
+2026-01-05,84199090,BG01316744 ~ VENTILADOR,Finlandia,Metropolitana,Aéreo,KN,1.71,270.03
+2026-01-05,84193900,1HA07-67038 ~ VENTILADOR,Malasia,Metropolitana,Courier/Aéreo,U,1.0,204.11
+2026-01-21,84199090,X14-149A ~ CAMISA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,130.0,9553.85
+2026-01-21,84199090,X14-150A ~ CAMISA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",KN,65.0,4414.44
+2026-01-06,84195000,C3PA2216293 ~ INTERCAMBIADOR DE CALOR,Brasil,Metropolitana,Aéreo,U,1.0,4403.67
+2026-01-07,84199090,06-52394-0-001 ~ ESTANTE,México,Metropolitana,Courier/Aéreo,KN,5.23,300.18
+2026-01-07,84193900,2T2607373AK ~ DESECADOR,Brasil,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,502.77
+2026-01-06,84195000,BG01332448 ~ ENFRIADOR DE AIRE,Suecia,Metropolitana,Aéreo,U,1.0,5639.52
+2026-01-07,84195000,23B145805 ~ INTERCOOLER,Brasil,Los Andes,Carretero / Terrestre,U,2.0,274.95
+2026-01-07,84199090,BG01316740 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,KN,24.5169,2008.02
+2026-01-12,84191100,7736.504.597 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,2304.17
+2026-01-12,84191100,7736.504.598 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,595.0,45699.32
+2026-01-12,84191100,7736.504.599 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,450.0,49289.73
+2026-01-12,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,157.0,17196.64
+2026-01-12,84191100,7736.507.766 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,229.02
+2026-01-12,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1193.0,130672.54
+2026-01-12,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,15.0,1642.99
+2026-01-15,84191100,7736.507.764 ~ CALEFON,Portugal,Valparaíso,"Marítima, Fluvial Y Lacustre",U,144.0,21303.16
+2026-01-15,84191100,7736.507.764 ~ CALEFON,Portugal,Valparaíso,"Marítima, Fluvial Y Lacustre",U,529.0,78259.55
+2026-01-15,84191100,7736.507.764 ~ CALEFON,Portugal,Valparaíso,"Marítima, Fluvial Y Lacustre",U,94.0,13906.23
+2026-01-08,84199090,CRE0769182K ~ KIT DE SOPLADOR VENTILADOR,México,Metropolitana,Aéreo,KN,4.0581,860.35
+2026-01-12,84199090,94848.2 ~ RACK DE LAVADO,Alemania,Metropolitana,Aéreo,KN,56.0,4480.49
+2026-01-12,84199090,41572 ~ PURGADOR,Alemania,Metropolitana,Aéreo,KN,2.2996,345.0
+2026-01-12,84199090,41574 ~ PURGADOR,Alemania,Metropolitana,Aéreo,KN,2.0009,300.19
+2026-01-12,84199090,41425.4 ~ ELECTROVALVULA,Alemania,Metropolitana,Aéreo,KN,1.0393,155.92
+2026-01-09,84195000,814667F ~ INTERCAMBIADOR,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,10.0,1157.13
+2026-01-14,84198100,DP373472 ~ PRENSA FRANCESA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,48.0,455.52
+2026-01-14,84198100,DP373476 ~ PRENSA FRANCESA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,102.0,774.17
+2026-01-15,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,474.0,50790.32
+2026-01-15,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,31.0,3321.73
+2026-01-15,84191100,7736.504.598 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,216.0,16228.75
+2026-01-15,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,354.0,21517.02
+2026-01-20,84191100,7736.504.597 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,213.0,15714.29
+2026-01-20,84191100,7736.504.598 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,27.0,1991.95
+2026-01-20,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,326.0,19457.19
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,625.0,41588.67
+2026-01-20,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,228.0,13608.1
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,647.0,43052.59
+2026-01-20,84191100,7736.507.769 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,18120.59
+2026-01-20,84191100,7736.504.599 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,69.0,7259.98
+2026-01-20,84191100,7736.504.602 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,13.0,1411.29
+2026-01-20,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,774.0,81438.06
+2026-01-20,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,406.0,24231.97
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1070.0,71774.97
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1070.0,71774.96
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1070.0,71774.97
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1070.0,71774.97
+2026-01-20,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1070.0,71774.96
+2026-01-20,84191100,7736.504.597 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,156.0,11483.12
+2026-01-20,84191100,7736.504.598 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,236.0,17371.91
+2026-01-20,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1023.0,60919.81
+2026-01-20,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,546.0,57319.11
+2026-01-20,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,442.0,26321.17
+2026-01-20,84191100,7736.507.769 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,204.0,18441.36
+2026-01-14,84199090,10144-52 ~ CASSETTE DE ESTERILIZACION,Alemania,Metropolitana,Aéreo,KN,256.0,139100.98
+2026-01-13,84198990,814667F. ~ ECONOMIZADOR,China,Metropolitana,Aéreo,U,12.0,1594.69
+2026-01-16,84199090,04-52409-1-001 ~ TARJETA,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,1.2041,377.9
+2026-01-16,84199090,02-52303-1-803 ~ VAPORIZADOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,18.1666,5701.66
+2026-01-16,84199090,103329-05 ~ MODULO DE ENTREGA,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,11.5622,3628.85
+2026-01-16,84199090,111818-01 ~ TAPA FILTRO,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,0.7461,234.16
+2026-01-16,84199090,02-52302-1-802 ~ MODULO ENTREGA,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,8.7761,2754.41
+2026-01-16,84199090,40-52411-011 ~ CONJUNTO ALIMENTADOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,1.027,322.33
+2026-01-19,84191100,SIN_CODIGO ~ TERMO,Perú,Metropolitana,Courier/Aéreo,U,11.0,6896.45
+2026-01-21,84198100,SIN_CODIGO ~ FREIDORA DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,240.0,3443.69
+2026-01-21,84198100,SIN_CODIGO ~ FREIDORA DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,180.0,5165.55
+2026-01-21,84198100,SIN_CODIGO ~ PARRILLA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,523.13
+2026-01-21,84198100,SIN_CODIGO ~ WAFLERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,1106.05
+2026-01-21,84198100,SIN_CODIGO ~ WAFLERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,2212.1
+2026-01-21,84198100,SIN_CODIGO ~ PLANCHA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,723.41
+2026-01-21,84198100,SIN_CODIGO ~ PLANCHA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,1016.37
+2026-01-21,84198100,SIN_CODIGO ~ CALENTADORES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,50.0,3587.19
+2026-01-21,84198100,SIN_CODIGO ~ LINEA DE COCINA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,919.22
+2026-01-21,84198100,SIN_CODIGO ~ LINEA DE COCINA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,807.11
+2026-01-21,84198100,SIN_CODIGO ~ LINEA DE COCINA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,642.7
+2026-01-21,84198100,SIN_CODIGO ~ DISPENSADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,597.86
+2026-01-21,84198100,SIN_CODIGO ~ DISPENSADOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,10.0,896.8
+2026-01-21,84198100,SIN_CODIGO ~ ARROCERA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,2615.66
+2026-01-16,84195000,BG01956915-01 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,U,1.0,10911.29
+2026-01-16,84195000,BG01956915-01 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,U,2.0,21822.58
+2026-01-19,84199090,SIN_CODIGO ~ KIT PARA REPARACION,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,10.1153,3367.71
+2026-01-21,84199090,SIN_CODIGO ~ KIT DE REPUESTOS,Italia,Metropolitana,Courier/Aéreo,KN,11.55,3318.71
+2026-01-19,84195000,23B819031 ~ INTERCOOLER~ VOLKSWAGEN~ ELECTRI,Brasil,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,55.47
+2026-01-20,84195000,38-604 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Courier/Aéreo,U,1.0,17157.98
+2026-01-30,84198100,0154781 ~ CAFETERA PROFESIONAL,Suiza,Metropolitana,Aéreo,U,3.0,2948.53
+2026-01-21,84195000,56021486 ~ INTERCAMBIADOR DE CALOR,Finlandia,Metropolitana,Aéreo,U,2.0,17942.32
+2026-01-20,84199090,BG01448937 ~ ELEMENTO,Finlandia,Metropolitana,Aéreo,KN,118.0187,11849.98
+2026-01-26,84198990,SIN_CODIGO ~ MAQUINA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1524.0
+2026-01-21,84195000,BG01134737 ~ ENFRIADOR,Letonia,Metropolitana,Aéreo,U,1.0,3047.66
+2026-01-22,84195000,2233495 ~ INTERCAMBIADOR DE CALOR,China,Metropolitana,Aéreo,U,1.0,1792.81
+2026-01-23,84195000,SIN_CODIGO ~ VAPORIZADOR ATMOSFERICO,India,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,37256.13
+2026-01-21,84195000,910.0079-00 ~ INTERCAMBIADOR DE CALOR,Suecia,Metropolitana,Aéreo,U,1.0,6521.15
+2026-01-21,84195000,BG01956915-01 ~ ENFRIADOR,Suecia,Metropolitana,Aéreo,U,1.0,10911.29
+2026-01-26,84199090,39360AK ~ RECIPIENTE,Alemania,Metropolitana,Aéreo,KN,2.3752,1983.9
+2026-01-26,84199090,39360AK ~ RECIPIENTE,Alemania,Metropolitana,Aéreo,KN,2.3752,1983.9
+2026-01-26,84199090,39360AK ~ RECIPIENTE,Alemania,Metropolitana,Aéreo,KN,1.1876,991.95
+2026-01-26,84199090,39360AK ~ RECIPIENTE,Alemania,Metropolitana,Aéreo,KN,19.0015,15871.22
+2026-01-28,84199090,10113-52 ~ CASSETTE DE ESTERILIZACION,Suiza,Metropolitana,Aéreo,KN,208.8,38979.37
+2026-01-27,84199090,94847.6 ~ RACK,Dinamarca,Metropolitana,Aéreo,KN,34.2932,4688.01
+2026-01-27,84199090,94847.9 ~ RACK,Dinamarca,Metropolitana,Aéreo,KN,17.9022,2447.29
+2026-01-27,84199090,94848.2 ~ RACK DE LAVADO,Dinamarca,Metropolitana,Aéreo,KN,37.1993,5085.28
+2026-01-30,84199090,39360AK ~ CONTENEDOR DE ESTERILIZACION,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,KN,12.8537,12895.27
+2026-01-29,84192000,94820 ~ LAVADORA DESINFECTADORA,España,Metropolitana,Aéreo,U,1.0,38036.08
+2026-01-28,84199090,BG00528647 ~ GUARDA FANGO,Finlandia,Metropolitana,Aéreo,KN,60.7477,5643.08
+2026-01-28,84199090,BG01316740 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,KN,15.645,2008.02
+2026-01-28,84199090,BG01316740 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,KN,15.645,2008.02
+2026-01-28,84199090,BG01316740 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,KN,15.645,2008.02
+2026-01-28,84199090,BG01316740 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,KN,15.645,2008.02
+2026-01-28,84199090,BG01316740 ~ ENFRIADOR,Finlandia,Metropolitana,Aéreo,KN,15.645,2008.02
+2026-01-28,84195000,BG00923586 ~ INTERCAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Aéreo,U,1.0,652.39
+2026-01-28,84195000,CP001164 ~ INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,4771.39
+2026-01-29,84191100,7736.504.598 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,214.0,15851.68
+2026-01-29,84191100,7736.504.599 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,292.0,30847.2
+2026-01-29,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,590.0,39417.9
+2026-01-29,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1075.0,71820.75
+2026-01-29,84191100,7736.504.597 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,152.64
+2026-01-29,84191100,7736.504.598 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,76.32
+2026-01-29,84191100,7736.504.599 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,217.68
+2026-01-29,84191100,7736.504.600 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,108.84
+2026-01-29,84191100,7736.504.602 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,224.61
+2026-01-29,84191100,7736.507.765 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,185.23
+2026-01-29,84191100,7736.507.767 ~ CALEFON,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,214.97
+2026-01-29,84199090,1619.PB4.056-000~ ELEMENTO DE CALEFACCION,China,Metropolitana,Aéreo,KN,0.6167,45.42
+2026-01-30,84195000,SIN_CODIGO ~ RADIADOR DE ACEITE,Brasil,Metropolitana,Aéreo,U,3.0,1023.02
+2026-01-30,84195000,SIN_CODIGO ~ ENFRIADOR,China,Metropolitana,Aéreo,U,222.0,2607.73
+2026-01-30,84195000,SIN_CODIGO ~ ENFRIADOR,China,Metropolitana,Aéreo,U,30.0,4139.2
+2026-01-30,84199090,41331.5 ~ PANEL,Alemania,Metropolitana,Courier/Aéreo,KN,3.709,1888.54
+2026-01-23,84194000,SIN-CODIGO ~MAQUINA DESTILADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,13112.28
+2026-01-21,84193900,SIN-CODIGO ~MAQUINA SECADORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,812.65
+2026-01-06,84198100,34800 ~MAQUINA,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1869.23
+2026-01-06,84198990,53100.0502 ~MAQUINA DE CAFE,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,4251.42
+2026-01-06,84198100,27850.0048 ~TERMO DISPENSADOR,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,27.0,1435.94
+2026-01-06,84198919,13300.0015 ~MAQUINA DE CAFE,Canadá,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,2817.57
+2026-01-06,84198919,23001.0024 ~MAQUINA DE CAFE,Canadá,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,2099.11
+2026-01-09,84198100,12950 ~CAFETERA,Canadá,Metropolitana,Aéreo,U,2.0,2224.04
+2026-01-20,84198990,XUHCTHD6T00033A ~EQUIPO DE CONSERVACION,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,4462.58
+2026-01-20,84199090,94-360-06 ~KIT,México,San Antonio,"Marítima, Fluvial Y Lacustre",KN,36.0923,3445.62
+2026-01-20,84199090,GLCK4610369 ~KIT,México,San Antonio,"Marítima, Fluvial Y Lacustre",KN,17.7538,1695.03
+2026-01-22,84199090,MAN000016053 ~KIT,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,0.8692,275.96
+2026-01-22,84199090,TBCENC-3050 ~KIT DE SERVICIO,Estados Unidos de América,Metropolitana,Courier/Aéreo,KN,3.0462,1208.63
+2026-01-22,84199090,GL4608185 ~KIT,Canadá,Metropolitana,Courier/Aéreo,KN,17.6769,7012.64
+2026-01-22,84199090,MCHF32Z4145 ~KIT,Canadá,Metropolitana,Courier/Aéreo,KN,6.4462,2557.27
+2026-01-27,84198100,E4SST305HEU1SWEU~HORNO,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,11.0,47758.71
+2026-01-15,84198100,OFE-5910 ~FREIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,6.0,27890.1
+2026-01-15,84198100,OFE-H413L ~FREIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,6.0,17482.35
+2026-01-15,84198100,JP-JL-01 ~COMBO DE PLANCHA Y PARRILLA DE D,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,3.0,13341.79
+2026-01-15,84198100,OFE-213 ~FREIDORA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,9.0,13893.26
+2026-01-09,84198990,SIN-CODIGO ~PISTOLA DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,500.0,1396.42
+2026-01-29,84198990,PR5-3T ~CONTROLADOR,Alemania,Metropolitana,Aéreo,U,1.0,2554.64
+2026-01-29,84198990,PZ28-3TD ~PLACA CALEFACTORA (MUFLA),Alemania,Metropolitana,Aéreo,U,1.0,2263.43
+2026-01-19,84198100,PV10101932 ~ MAQUINA EXPENDEDORA DE CAFE~ JOF,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,11.0,17659.15
+2026-01-19,84198100,BLUEG23 ~ MAQUINA EXPENDEDORA DE CAFE~ JOF,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,7566.91
+2026-01-19,84198100,ORIONT ~ MAQUINA EXPENDEDORA DE CAFE~ JOF,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,9245.84
+2026-01-29,84198990,A1000CI ~ INCUBADORA DE TEMP.CONSTANTE~ BI,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2886.38
+2026-01-02,84198100,DP-300-E ~ HERVIDOR DE AGUA ELECTRICO~ ZHAO,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,40.0,2582.52
+2026-01-02,84198100,DP-400-E ~ HERVIDOR DE AGUA ELECTRICO~ ZHAO,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,25.0,2443.65
+2026-01-12,84198990,AST05EVF ~ ABATIDOR DE TEMPERATURA~ VENIX.-,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,3924.42
+2026-01-12,84198990,KDA10EVF ~ ABATIDOR DE TEMPERATURA~ VENIX.-,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,19024.64
+2026-01-23,84198990,SIN-CODIGO ~ CALENTADOR~ AKMLAB-F~ ANALOGO~ P,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,54.29
+2026-01-23,84198100,SIN-CODIGO ~ MAQUINA CAFETERA~ SHAOCHEN-F~ EL,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,516.0,1947.92
+2026-01-23,84198100,V-BMGN3A-EN ~ BANO MARIA~ SHANDONG-F~ MOD V-BM,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,3899.64
+2026-01-23,84198100,V-BMGN4A-EN ~ BANO MARIA~ SHANDONG-F~ MOD V-BM,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,7106.4
+2026-01-23,84198100,V-A-300 ~ TOSTADOR~ SHANDONG-F~ MOD V-A-30,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,12.0,2231.59
+2026-01-23,84198100,HEATINGPLATE ~ CALENTADOR DE PLATOS~ SHANDONG-F,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1330.49
+2026-01-23,84199090,SLIDETRAY ~ BANDEJA ANTIDESLIZANTE~ SHANDONG,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,29.44,334.32
+2026-01-23,84198100,V-AT-6 ~ TOSTADOR~ SHANDONG-F~ MOD V-AT-6,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,25.0,2220.09
+2026-01-29,84193900,SH7000-000 ~ SECADORA DE CUBIERTOS~ FRUCOSOL-,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,5828.57
+2026-01-29,84193900,SH3000-000 ~ SECADORA DE CUBIERTOS~ FRUCOSOL-,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1985.34
+2026-01-16,84198990,VAC2019A ~ CONDENSADOR~ NS FOOD-F~ MODELO V,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,163531.32
+2026-01-07,84195000,1771024 ~INTERCAMBIADOR DE CALOR,Taiwán (Formosa),Valparaíso,"Marítima, Fluvial Y Lacustre",U,25.0,4539.46
+2026-01-22,84192000,Y05020 ~AUTOCLAVE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,4554.97
+2026-01-22,84192000,Y05021 ~AUTOCLAVE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,15321.28
+2026-01-22,84192000,Y05202 ~AUTOCLAVE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,20.0,17391.72
+2026-01-22,84192000,Y04983 ~DESTILADOR DE AGUA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,1832.34
+2026-01-23,84198990,8356 ~ MAQUINA TOSTADORA~ PCTRONIX-F~ R,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,777.64
+2026-01-22,84199090,DFT-KF-OM2-OS ~MAQUINA PARA CAFE,Hong Kong (Región administrativa especial de China),Metropolitana,Courier/Aéreo,KN,6.7154,2839.1
+2026-01-13,84198100,EB-4A ~HORNOS ELECTRICOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,174.0,41986.11
+2026-01-13,84198100,EG-818 ~PARRILLAS ELECTRICAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,70.0,3176.08
+2026-01-13,84198100,EG-820 ~PARRILLAS ELECTRICAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,40.0,3134.83
+2026-01-13,84198100,DE-1 ~PLANCHAS P/HACER CREPES,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,30.0,1732.41
+2026-01-15,84198100,ET-ZL5 ~FREIDORA ELECTRICA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,200.0,3875.88
+2026-01-15,84198100,ET-ZL6 ~FREIDORA ELECTRICA,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,100.0,3875.88
+2026-01-15,84199090,KIT_REP ~KIT DE REPUESTOS,China,Valparaíso,"Marítima, Fluvial Y Lacustre",KN,2.4231,17.34
+2026-01-09,84198100,IMMERSION_CIRCUL~MANTENEDOR DE TEMPERATURA,China,Metropolitana,Courier/Aéreo,U,30.0,601.07
+2026-01-29,84191900,SIN-CODIGO ~CALENTADOR DE LIQUIDOS,Italia,Metropolitana,Courier/Aéreo,U,2.0,39883.97
+2026-01-16,84198990,HG6530V ~PISTOLA DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,144.0,7617.6
+2026-01-06,84198990,SIN-CODIGO ~EQUIPO DE PASTEURIZACION,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,1260.75
+2026-01-28,84198990,DHG181RT ~PISTOLA DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,14578.0
+2026-01-28,84198990,HG5030K ~PISTOLA DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,192.0,6326.4
+2026-01-13,84193900,SIN-CODIGO ~SECADOR DE AIRE,Brasil,Metropolitana,Aéreo,U,4.0,3845.55
+2026-01-13,84193900,SIN-CODIGO ~SECADOR DE AIRE,Brasil,Metropolitana,Aéreo,U,6.0,5642.26
+2026-01-30,84198100,06OSC22C0150 ~MAQUINA CAFETERA,Italia,Metropolitana,Aéreo,U,2.0,1595.25
+2026-01-30,84198100,01APPTCA22C56 ~MAQUINA CAFETERA,Italia,Metropolitana,Aéreo,U,3.0,4600.39
+2026-01-30,84198100,055PRX22 ~MAQUINA CAFETERA,Italia,Metropolitana,Aéreo,U,1.0,1430.1
+2026-01-05,84191200,GST1-OX-088 ~ CALENTADOR SOLAR DE AGUA~ DUCTO,Dinamarca,Antofagasta,"Marítima, Fluvial Y Lacustre",U,1.0,180979.6
+2026-01-14,84191200,GST1-OX-089 ~ CALENTADOR SOLAR DE AGUA~ DUCTO,Polonia,Antofagasta,"Marítima, Fluvial Y Lacustre",U,1.0,23084.75
+2026-01-07,84195000,97370199 ~ INTERCAMBIADOR DE CALOR~ HUAWEI-,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2494.29
+2026-01-08,84198100,UZ230HWUZDDAA ~MAQUINA CAFETERA,Italia,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,9243.95
+2026-01-12,84199090,SR.000.069.045 ~CONECTOR L,Italia,Metropolitana,Aéreo,KN,2.2154,366.98
+2026-01-12,84199090,SR.000.084.001 ~SONDA,Italia,Metropolitana,Aéreo,KN,12.2923,2035.63
+2026-01-16,84199090,SIN-CODIGO ~ KIT PARA MANTENIMIENTO~ KC-F~ DE,Alemania,Metropolitana,Aéreo,KN,7.5,397.37
+2026-01-14,84195000,SIN-CODIGO ~ REFRIGERADOR DE ACEITE~ KC-F~ DE,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,9198.74
+2026-01-16,84198990,REATOR ~REACTOR VIDRIADO,Brasil,Antofagasta,Carretero / Terrestre,U,1.0,82074.63
+2026-01-19,84198990,BSD-594-SPEZ ~ CALENTADOR DE SALES FUNDIDAS~ BE,Alemania,Antofagasta,"Marítima, Fluvial Y Lacustre",U,1.0,610120.23
+2026-01-19,84195000,SIN-CODIGO ~ INTERCAMBIADOR DE CALOR~ EUROKLI,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,714.56
+2026-01-30,84191200,GST1-SX-037 ~CALENTADOR SOLAR DE AGUA,Dinamarca,Metropolitana,Courier/Aéreo,U,1.0,4851.2
+2026-01-26,84199090,SR.A03.099.002 ~ KIT PARA MANTENCION~ SPINEL-F~ C,Italia,Metropolitana,Aéreo,KN,18.8692,2257.13
+2026-01-26,84199090,SR.000.054.019 ~ SOPORTE~ SPINEL-F~ COMPLETO~ REP,Italia,Metropolitana,Aéreo,KN,94.2077,11268.01
+2026-01-30,84199090,5.7616E3 ~KIT COMBINACION,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",KN,11.0,1082.92
+2026-01-30,84198990,MMDD4TAPV2 ~DISPENSADORES DE BEBIDAS,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,32716.41
+2026-01-05,84198990,4038262 ~ENFRIADOR DE ACEITE,Origenes o Destinaciones no precisadas por razones comerciales o militares,Metropolitana,Courier/Aéreo,U,13.0,1147.14
+2026-01-14,84195000,1119010-KS1A0 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,57.0,889.63
+2026-01-20,84193900,SIN-CODIGO ~SECADOR DE AIRE,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,70.0,1961.88
+2026-01-21,84199090,SIN-CODIGO ~PUERTA DE VIDRIO,Italia,Metropolitana,Aéreo,KN,6.6231,397.78
+2026-01-21,84199090,SIN-CODIGO ~TIRADOR,Italia,Metropolitana,Aéreo,KN,3.9846,239.1
+2026-01-07,84194000,10DESA0081 ~DESTILADOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,8.0,7740.05
+2026-01-07,84194000,10DESA0041 ~DESTILADOR,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,6.0,4898.23
+2026-01-02,84195000,YE32003A ~ INTERCAMBIADOR DE CALOR~ EPSILON,Austria,Talcahuano,"Marítima, Fluvial Y Lacustre",U,8.0,8274.89
+2026-01-02,84198100,PS740-2GPJ ~HORNO INDUSTRIAL,Estados Unidos de América,Valparaíso,"Marítima, Fluvial Y Lacustre",U,7.0,187633.99
+2026-01-05,84191200,A3F0L6222794 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,11.0,17399.4
+2026-01-05,84191200,A3F0H7422794 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,3.0,11347.41
+2026-01-05,84191200,A3F0H6722794 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,5.0,10659.71
+2026-01-05,84191200,A3F0L6222794 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,6.0,9490.58
+2026-01-05,84191200,A3A0L62PGP75 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,6.0,8491.95
+2026-01-05,84191200,A3F0H7422794 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,7564.93
+2026-01-05,84191200,A3H0H70P9016 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,5.0,7421.2
+2026-01-05,84191200,A3A0L62PGP45 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,5.0,6945.27
+2026-01-05,84191200,A3E1H70VW4A5 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,6127.6
+2026-01-05,84191200,A3A0L55PGP55 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,7.0,5719.09
+2026-01-05,84191200,A3E0L55PGP55 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,5.0,4595.7
+2026-01-05,84191200,A3E0L51PGP75 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,6.0,4411.87
+2026-01-05,84191200,A3A0L62PGP45 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,3.0,4209.25
+2026-01-05,84191200,A3F0H7422794 ~ACUMULADORES VERTICALES,Italia,Valparaíso,"Marítima, Fluvial Y Lacustre",U,90.0,43050.99
+2026-01-07,84199090,SIN-CODIGO ~ENCENDIDO,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,46.5,1296.5
+2026-01-19,84198100,HW-819 ~ CALENTADOR~ G.U.C.E.-F~ HW-819~,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,5.0,233.77
+2026-01-07,84191100,M5-DGL ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,400.0,21616.13
+2026-01-07,84191100,M7-DGL ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,140.0,8535.71
+2026-01-07,84199090,12951100A00883 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,74.0,1501.44
+2026-01-14,84193900,MEM-UF260 ~ESTUFA DE SECADO,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,7842.38
+2026-01-14,84193900,MEM-UF750 ~ESTUFA DE SECADO,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,6804.28
+2026-01-14,84193900,MEM-UF75 ~ESTUFA DE SECADO,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2001.58
+2026-01-14,84198919,MEM-WTB-24 ~BANO DE AGUA,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,2195.94
+2026-01-14,84198919,MEM-WTB-11 ~BANO DE AGUA,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,1758.41
+2026-01-16,84199090,GL74328 ~MEMBRANA,China,Metropolitana,Courier/Aéreo,KN,7.5231,1544.57
+2026-01-12,84199090,25793 ~BURLETE DE PUERTA,Estados Unidos de América,Metropolitana,Aéreo,KN,60.0,1389.16
+2026-01-12,84199090,25643 ~BURLETE DE PUERTA,Estados Unidos de América,Metropolitana,Aéreo,KN,60.0,1810.03
+2026-01-12,84199090,65466 ~CANASTILLO,Estados Unidos de América,Metropolitana,Aéreo,KN,11.3538,1536.32
+2026-01-12,84199090,14249 ~KIT DE REPUESTOS,Estados Unidos de América,Metropolitana,Aéreo,KN,239.6615,32424.69
+2026-01-19,84198100,M222476 ~MANTENEDOR DE PLATOS PREPARADO,Reino Unido,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,41819.7
+2026-01-14,84198990,08545 ~PRENSA DE EMPALME,Estados Unidos de América,Metropolitana,Aéreo,U,1.0,12046.01
+2026-01-14,84199090,08788 ~PLANTILLA,Estados Unidos de América,Metropolitana,Aéreo,KN,9.0231,863.22
+2026-01-16,84195000,100900 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,2626.69
+2026-01-16,84195000,179062 ~INTERCAMBIADOR DE CALOR,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,4.0,578.82
+2026-01-20,84191100,M7-DGN ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,150.0,8843.74
+2026-01-20,84191100,M5-DGL ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,100.0,5225.77
+2026-01-20,84191100,M10-DGL ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,350.0,26001.54
+2026-01-20,84191100,M10-DGN ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,200.0,15317.25
+2026-01-20,84191100,M5-DGL ~CALEFONT,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,150.0,7838.66
+2026-01-20,84199090,SIN-CODIGO ~KIT DE REPUESTOS,China,San Antonio,"Marítima, Fluvial Y Lacustre",KN,372.0,62.62
+2026-01-19,84195000,113901 ~INTERCAMBIADOR DE CALOR,Origenes o Destinaciones no precisadas por razones comerciales o militares,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,4410.57
+2026-01-02,84198100,SIN-CODIGO ~FREIDORA,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,2500.0
+2026-01-02,84198100,SIN-CODIGO ~PLANCHA DE GAS,China,San Antonio,"Marítima, Fluvial Y Lacustre",U,2.0,1700.0
+2026-01-12,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Estados Unidos de América,Metropolitana,Aéreo,U,3.0,19016.04
+2026-01-21,84193900,SIN-CODIGO ~SECADOR DE AIRE,Brasil,Los Andes,Carretero / Terrestre,U,20.0,898.89
+2026-01-28,84192000,SIN-CODIGO ~AUTOCLAVE~MEDSINGLONG-F~MSLTA04~A,China,Valparaíso,"Marítima, Fluvial Y Lacustre",U,2.0,478.42
+2026-01-02,84199090,SIN-CODIGO ~PLACA DE INTERCAMBIADOR DE CALOR,Dinamarca,San Antonio,"Marítima, Fluvial Y Lacustre",KN,16.6,1136.7
+2026-01-05,84198920,SIN-CODIGO ~EVAPORADOR,Argentina,Los Andes,Carretero / Terrestre,U,2.0,1518.41
+2026-01-05,84198920,SIN-CODIGO ~EVAPORADOR,Argentina,Los Andes,Carretero / Terrestre,U,10.0,5478.18
+2026-01-19,84195000,SIN-CODIGO ~INTERCAMBIADOR DE CALOR,Alemania,San Antonio,"Marítima, Fluvial Y Lacustre",U,3.0,1634.47
+2026-01-21,84198990,17-107-588-020 ~ ENFRIADOR DE ACEITE,Estados Unidos de América,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,30648.94
+2026-01-26,84198919,FREIDORA-PROPANO~FREIDORA,España,San Antonio,"Marítima, Fluvial Y Lacustre",U,1.0,7480.22
